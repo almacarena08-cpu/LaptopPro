@@ -4,7 +4,7 @@
       <div class="lp-footer-grid">
         <div class="lp-footer-brand">
           <a class="lp-brand lp-brand--footer" href="<?= h(url('/')) ?>" aria-label="Inicio de LaptopPro">
-            <img src="<?= h(url('/assets/images/laptoppro-logo-brand.png')) ?>" alt="" width="794" height="192">
+            <img src="<?= h(url('/assets/images/laptoppro-logo-footer.png')) ?>" alt="" width="794" height="192">
           </a>
           <p>Tecnología seleccionada para que trabajes, crees y disfrutes al máximo.</p>
           <div class="lp-footer-social" aria-label="Redes sociales"><a href="<?= h(url('/contacto/')) ?>" aria-label="Facebook">f</a><a href="<?= h(url('/contacto/')) ?>" aria-label="LinkedIn">in</a><a href="<?= h(url('/contacto/')) ?>" aria-label="X">x</a></div>

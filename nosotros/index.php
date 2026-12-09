@@ -6,54 +6,91 @@ $pageDescription = 'Conocé la idea detrás de LaptopPro: una experiencia de dem
 $pageCanonical = absolute_url('/nosotros/');
 $active = 'nosotros';
 $crumbs = [['label' => 'Inicio', 'path' => '/'], ['label' => 'Nosotros', 'path' => null]];
+$sampleReviews = [
+  ['name' => 'Lucía R.', 'avatar' => 'reviewer-1.jpeg', 'rating' => 5, 'quote' => 'Me resultó fácil encontrar la categoría que buscaba. Las fichas muestran la información sin hacerte saltar de una página a otra.'],
+  ['name' => 'Tomás G.', 'avatar' => 'reviewer-2.jpeg', 'rating' => 4, 'quote' => 'Pude comparar las notebooks con calma y guardar una en favoritos. El recorrido se entiende rápido.'],
+  ['name' => 'Valentina M.', 'avatar' => 'reviewer-3.jpeg', 'rating' => 5, 'quote' => 'Me gustó poder ver las fotos en detalle. Encontré enseguida lo que quería revisar del catálogo.'],
+  ['name' => 'Mateo F.', 'avatar' => 'reviewer-4.jpeg', 'rating' => 4, 'quote' => 'Probé la página desde el celular y pude recorrer las categorías sin perderme. Se siente ordenada.'],
+];
 $structuredData = [['@type' => 'AboutPage', 'name' => $pageTitle, 'description' => $pageDescription, 'url' => $pageCanonical], breadcrumb_schema($crumbs)];
 
 require dirname(__DIR__) . '/includes/header.php';
 ?>
 <main id="main">
-  <div class="container"><?php render_breadcrumb($crumbs); ?></div>
   <section class="lp-about-hero" aria-labelledby="about-title">
+    <div class="lp-container lp-about-breadcrumb"><?php render_breadcrumb($crumbs); ?></div>
     <div class="lp-container lp-about-hero-inner">
       <div class="lp-about-hero-copy">
-        <p class="lp-eyebrow">TECNOLOGÍA PARA TU PRÓXIMO CAPÍTULO</p>
-        <h1 id="about-title">Elegí mejor tecnología. <span>Hacé más con tus ideas.</span></h1>
-        <p>Una tienda de demostración para explorar equipos, comparar lo importante y encontrar herramientas para trabajar, estudiar o crear.</p>
-        <div class="lp-about-actions"><a class="lp-button lp-button--primary" href="<?= h(url('/catalogo/')) ?>">Encontrá tu próximo equipo <?= icon('arrow-right', 18) ?></a><a class="lp-about-secondary-link" href="#recorrido">Así funciona <span aria-hidden="true">↓</span></a></div>
+        <p class="lp-eyebrow">TECNOLOGÍA PARA LO QUE VIENE</p>
+        <h1 id="about-title">Cada idea merece <span>un gran equipo.</span></h1>
+        <p>LaptopPro es una tienda de demostración para explorar tecnología, comparar detalles y encontrar opciones que acompañen tu día.</p>
+        <div class="lp-about-actions"><a class="lp-button lp-button--primary" href="<?= h(url('/catalogo/')) ?>">Explorar el catálogo <?= icon('arrow-right', 18) ?></a><a class="lp-about-secondary-link" href="#que-encontraras">Conocé la experiencia <span aria-hidden="true">↓</span></a></div>
         <p class="lp-about-demo-note"><?= icon('spark', 17) ?><span>Proyecto de demostración · No se procesan pagos reales</span></p>
       </div>
-      <div class="lp-about-visual">
-        <div class="lp-about-collage" role="img" aria-label="Composición de notebook, celular y auriculares">
-          <span class="lp-about-collage-orbit" aria-hidden="true"></span>
-          <div class="lp-about-product lp-about-product--phone"><img src="<?= h(url('/assets/images/products/celular-orion-x5-256gb.png')) ?>" alt="" width="885" height="1600" decoding="async"></div>
-          <div class="lp-about-product lp-about-product--headphones"><img src="<?= h(url('/assets/images/products/auriculares-pulse-anc-wireless.png')) ?>" alt="" width="480" height="480" decoding="async"></div>
-          <div class="lp-about-product lp-about-product--laptop"><img src="<?= h(url('/assets/images/products/notebook-zenithbook-air-14.png')) ?>" alt="" width="480" height="360" decoding="async"></div>
-          <span class="lp-about-image-badge"><?= icon('spark', 19) ?><span><strong>Tu próximo proyecto, en marcha</strong><small>Elegí · conectá · creá</small></span></span>
+      <div class="lp-about-visual"><img class="lp-about-hero-image" src="<?= h(url('/assets/images/about/office-building.jpeg')) ?>" alt="Edificio de LaptopPro iluminado al atardecer" width="1365" height="768" fetchpriority="high" decoding="async"></div>
+    </div>
+  </section>
+
+  <section class="lp-about-story" aria-labelledby="story-title">
+    <div class="lp-container lp-about-story-grid">
+      <div class="lp-about-story-copy">
+        <p class="lp-eyebrow">SOBRE LAPTOPPRO</p>
+        <h2 id="story-title">Una experiencia simple para elegir <span>con más claridad.</span></h2>
+        <p>Creemos que encontrar tecnología no debería sentirse complicado. Por eso reunimos categorías, imágenes y datos de producto en un recorrido fácil de explorar.</p>
+        <p>Esta tienda es una demostración: podés conocer el catálogo y probar sus funciones, sin compras ni pagos reales.</p>
+        <div class="lp-about-facts" aria-label="Datos de la experiencia LaptopPro">
+          <div><strong>Varias</strong><span>categorías para explorar</span></div>
+          <div><strong>Galerías</strong><span>en productos seleccionados</span></div>
+          <div><strong>0</strong><span>pagos reales</span></div>
         </div>
-        <span class="lp-about-image-caption">PENSADA PARA LO QUE VIENE <span aria-hidden="true">/</span> LAPTOPPRO</span>
+      </div>
+      <div class="lp-about-story-visual">
+        <img src="<?= h(url('/assets/images/about/team.jpeg')) ?>" alt="Equipo de LaptopPro conversando alrededor de una mesa con computadoras" width="1024" height="682" loading="lazy" decoding="async">
+        <div class="lp-about-story-note"><span><?= icon('check', 17) ?></span><div><strong>Tecnología que acompaña tus ideas</strong><small>Una experiencia pensada para explorar</small></div></div>
       </div>
     </div>
   </section>
 
-  <section class="lp-about-manifesto" aria-labelledby="manifesto-title">
-    <div class="lp-container lp-about-manifesto-inner">
-      <div><p class="lp-eyebrow">EL PUNTO DE PARTIDA</p><h2 id="manifesto-title">Primero, la idea. <span>Después, la herramienta.</span></h2></div>
-      <p>La tecnología que sirve es la que acompaña lo que querés hacer. Por eso esta experiencia pone el foco en descubrir, entender y elegir sin vueltas.</p>
-    </div>
-  </section>
-
-  <section class="lp-about-journey" id="recorrido" aria-labelledby="journey-title">
+  <section class="lp-about-features" id="que-encontraras" aria-labelledby="features-title">
     <div class="lp-container">
-      <header class="lp-about-journey-heading"><p class="lp-eyebrow">UNA TIENDA PENSADA COMO RECORRIDO</p><h2 id="journey-title">De la pregunta a la elección, sin perderte en el camino.</h2><p>Cada pantalla ayuda a resolver una parte de la decisión.</p></header>
-      <div class="lp-about-journey-grid">
-        <article class="lp-about-journey-card"><div class="lp-about-journey-top"><span>01</span><?= icon('search', 20) ?></div><h3>¿Qué querés hacer?</h3><p>Empezá por categorías claras y acercate rápido al tipo de equipo que estás buscando.</p><div class="lp-about-preview lp-about-preview--categories"><span>EXPLORAR POR</span><div><b>Notebooks</b><b>Audio</b><b>Celulares</b></div></div></article>
-        <article class="lp-about-journey-card"><div class="lp-about-journey-top"><span>02</span><?= icon('target', 20) ?></div><h3>¿Qué te conviene?</h3><p>Revisá imágenes, precios y especificaciones para comparar con más contexto.</p><div class="lp-about-preview lp-about-preview--details"><span><?= icon('check', 14) ?> Fotos de producto</span><span><?= icon('check', 14) ?> Ficha técnica</span><span><?= icon('check', 14) ?> Precio visible</span></div></article>
-        <article class="lp-about-journey-card"><div class="lp-about-journey-top"><span>03</span><?= icon('cart', 20) ?></div><h3>¿Qué sigue?</h3><p>Probá el recorrido de carrito y checkout con transparencia: es una demo, no un cobro.</p><div class="lp-about-preview lp-about-preview--demo"><span class="lp-about-demo-dot"></span><strong>Compra de demostración</strong><small>Sin pagos reales</small></div></article>
+      <header class="lp-about-features-heading"><p class="lp-eyebrow">UNA EXPERIENCIA PENSADA PARA VOS</p><h2 id="features-title">Todo lo que necesitás para explorar a tu manera.</h2><p>Un recorrido claro, desde la primera búsqueda hasta tus favoritos.</p></header>
+      <div class="lp-about-features-grid">
+        <article class="lp-about-feature-card"><span class="lp-about-feature-icon"><?= icon('search', 21) ?></span><h3>Explorá por categoría</h3><p>Encontrá notebooks, celulares, audio y más en un catálogo ordenado.</p><a href="<?= h(url('/catalogo/')) ?>">Ver categorías <?= icon('arrow-right', 16) ?></a></article>
+        <article class="lp-about-feature-card"><span class="lp-about-feature-icon"><?= icon('target', 21) ?></span><h3>Compará con contexto</h3><p>Revisá imágenes, precios y especificaciones de cada producto.</p><a href="<?= h(url('/catalogo/')) ?>">Conocer productos <?= icon('arrow-right', 16) ?></a></article>
+        <article class="lp-about-feature-card"><span class="lp-about-feature-icon"><?= icon('heart', 21) ?></span><h3>Guardá tus favoritos</h3><p>Usá la lista de deseos para tener a mano lo que te interesa.</p><a href="<?= h(url('/carrito/?vista=deseos')) ?>">Ver lista de deseos <?= icon('arrow-right', 16) ?></a></article>
+        <article class="lp-about-feature-card"><span class="lp-about-feature-icon"><?= icon('cart', 21) ?></span><h3>Probá el recorrido</h3><p>Sumá productos al carrito y conocé cómo funciona la experiencia.</p><a href="<?= h(url('/catalogo/')) ?>">Empezar a explorar <?= icon('arrow-right', 16) ?></a></article>
       </div>
     </div>
   </section>
 
-  <section class="lp-about-cta-section">
-    <div class="lp-container"><div class="lp-about-cta"><div><p class="lp-eyebrow">¿EMPEZAMOS?</p><h2>Tu próxima idea merece las herramientas correctas.</h2><p>Explorá el catálogo y recorré la experiencia.</p></div><a class="lp-button lp-button--light" href="<?= h(url('/catalogo/')) ?>">Ir al catálogo <?= icon('arrow-right', 18) ?></a></div></div>
+  <section class="lp-about-gallery" aria-labelledby="gallery-title">
+    <div class="lp-container">
+      <header class="lp-about-gallery-heading"><p class="lp-eyebrow">EL UNIVERSO LAPTOPPRO</p><h2 id="gallery-title">Ideas, tecnología y conocimiento.</h2><p>Una mirada visual a los espacios que inspiran nuestra experiencia.</p></header>
+      <div class="lp-about-gallery-grid">
+        <figure class="lp-about-gallery-card lp-about-gallery-card--wide"><img src="<?= h(url('/assets/images/about/workspace.jpeg')) ?>" alt="Espacio de trabajo LaptopPro con una notebook y accesorios" width="1024" height="682" loading="lazy" decoding="async"><figcaption><strong>Un lugar para crear</strong><span>Herramientas para cada proyecto</span></figcaption></figure>
+        <figure class="lp-about-gallery-card"><img src="<?= h(url('/assets/images/about/technology.jpeg')) ?>" alt="Puesto de trabajo con monitores y equipos tecnológicos" width="1152" height="768" loading="lazy" decoding="async"><figcaption><strong>La tecnología en acción</strong><span>Opciones para distintos desafíos</span></figcaption></figure>
+        <figure class="lp-about-gallery-card"><img src="<?= h(url('/assets/images/about/technical-service.jpeg')) ?>" alt="Área de servicio técnico con herramientas y equipos de diagnóstico" width="1152" height="768" loading="lazy" decoding="async"><figcaption><strong>Conocimiento técnico</strong><span>Atención al detalle en cada equipo</span></figcaption></figure>
+      </div>
+      <p class="lp-about-gallery-note">Imágenes ilustrativas de la experiencia LaptopPro.</p>
+    </div>
+  </section>
+
+  <section class="lp-about-promise" aria-labelledby="promise-title">
+    <div class="lp-container">
+      <header class="lp-about-promise-heading"><p class="lp-eyebrow">RESEÑAS DE MUESTRA</p><h2 id="promise-title">Así se siente la experiencia.</h2><p>Comentarios y perfiles de muestra; las fotos de Pexels son ilustrativas y no corresponden a clientes reales.</p></header>
+      <div class="lp-about-review-grid">
+        <?php foreach ($sampleReviews as $review): ?>
+          <article class="lp-about-review-card">
+            <header class="lp-about-review-person">
+              <span class="lp-about-review-avatar"><img src="<?= h(url('/assets/images/about/' . $review['avatar'])) ?>" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
+              <span class="lp-about-review-identity"><strong><?= h($review['name']) ?></strong><small>Perfil de demostración</small></span>
+              <span class="lp-about-review-stars" role="img" aria-label="Calificación de ejemplo: <?= h((string) $review['rating']) ?> de 5 estrellas"><?= str_repeat('★', (int) $review['rating']) . str_repeat('☆', 5 - (int) $review['rating']) ?></span>
+            </header>
+            <blockquote><?= h($review['quote']) ?></blockquote>
+          </article>
+        <?php endforeach; ?>
+      </div>
+    </div>
   </section>
 </main>
 <?php require dirname(__DIR__) . '/includes/footer.php'; ?>
