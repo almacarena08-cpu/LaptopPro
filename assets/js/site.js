@@ -220,3 +220,54 @@ document.querySelectorAll('[data-wishlist-form]').forEach((form) => {
     }
   });
 });
+
+const authSwitcher = document.querySelector('[data-auth-switcher]');
+if (authSwitcher) {
+  const setAuthMode = (mode, updateHistory = false, focusHeading = false) => {
+    if (mode !== 'login' && mode !== 'register') return;
+    const registerActive = mode === 'register';
+    authSwitcher.dataset.authMode = mode;
+    authSwitcher.classList.toggle('auth-switcher--register', registerActive);
+    document.title = `${registerActive ? 'Crear cuenta' : 'Ingresar'} | LaptopPro`;
+    document.querySelector('link[rel="canonical"]')?.setAttribute('href', `${window.location.origin}${window.location.pathname}`);
+    document.querySelector('meta[name="description"]')?.setAttribute(
+      'content',
+      registerActive
+        ? 'Registrate en LaptopPro para guardar direcciones y consultar tus pedidos de demostración.'
+        : 'Ingresá a tu cuenta LaptopPro para consultar direcciones y pedidos.',
+    );
+
+    authSwitcher.querySelectorAll('[data-auth-panel]').forEach((panel) => {
+      const active = panel.dataset.authPanel === mode;
+      panel.inert = !active;
+      panel.setAttribute('aria-hidden', String(!active));
+    });
+    authSwitcher.querySelectorAll('.auth-toggle-copy').forEach((copy) => {
+      const active = copy.classList.contains(`auth-toggle-copy--${mode}`);
+      copy.classList.toggle('is-active', active);
+      copy.inert = !active;
+      copy.setAttribute('aria-hidden', String(!active));
+    });
+
+    if (updateHistory) {
+      const target = authSwitcher.querySelector(`[data-auth-mode="${mode}"]`);
+      if (target && target.href !== window.location.href) {
+        window.history.pushState({ authMode: mode }, '', target.href);
+      }
+    }
+
+    if (focusHeading) {
+      authSwitcher.querySelector(`[data-auth-panel="${mode}"] h1`)?.focus({ preventScroll: true });
+    }
+  };
+
+  const modeFromLocation = () => window.location.pathname.endsWith('/registro.php') ? 'register' : 'login';
+  authSwitcher.addEventListener('click', (event) => {
+    const trigger = event.target.closest('[data-auth-mode]');
+    if (!trigger || trigger.dataset.authMode === authSwitcher.dataset.authMode) return;
+    event.preventDefault();
+    setAuthMode(trigger.dataset.authMode, true, true);
+  });
+  window.addEventListener('popstate', () => setAuthMode(modeFromLocation()));
+  setAuthMode(authSwitcher.dataset.authMode);
+}

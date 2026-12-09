@@ -5,6 +5,9 @@ $pageCanonical = $pageCanonical ?? absolute_url('/');
 $pageImage = $pageImage ?? absolute_url('/assets/images/hero-laptop-photo.png');
 $active = $active ?? '';
 $structuredData = $structuredData ?? [];
+if (empty($authPage)) {
+    unset($_SESSION['logout_complete']);
+}
 $cartQuantity = array_sum(array_map('intval', $_SESSION['cart'] ?? []));
 $wishlistQuantity = count(get_wishlist_ids());
 $headerUser = current_user();
@@ -50,7 +53,7 @@ $navItems = [
   <meta name="twitter:image" content="<?= h($pageImage) ?>">
   <?php if ($structuredData !== []): ?><script type="application/ld+json"><?= json_ld($structuredData) ?></script><?php endif; ?>
 </head>
-<body>
+<body<?= !empty($authPage) ? ' class="auth-page"' : '' ?>>
   <a class="skip-link" href="#main">Saltar al contenido</a>
   <div class="lp-topbar">
     <div class="lp-container lp-topbar-inner">

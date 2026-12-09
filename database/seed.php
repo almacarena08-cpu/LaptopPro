@@ -11,7 +11,11 @@ if (PHP_SAPI !== 'cli') {
 
 require_once dirname(__DIR__) . '/app/autoload.php';
 $pdo = Connection::get();
-$source = json_decode(file_get_contents(dirname(__DIR__) . '/content/products.json'), true, 512, JSON_THROW_ON_ERROR);
+$contentDirectory = dirname(__DIR__) . '/content';
+$source = array_merge(
+    json_decode(file_get_contents($contentDirectory . '/products.json'), true, 512, JSON_THROW_ON_ERROR),
+    json_decode(file_get_contents($contentDirectory . '/products-extra.json'), true, 512, JSON_THROW_ON_ERROR)
+);
 $productDao = new ProductDAO($pdo);
 
 $pdo->beginTransaction();

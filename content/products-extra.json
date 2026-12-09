@@ -1,0 +1,2509 @@
+[
+  {
+    "id": "muestra-notebooks-01",
+    "slug": "muestra-notebooks-aerobook-14",
+    "name": "AeroBook 14",
+    "category": "notebooks",
+    "categoryLabel": "Notebooks",
+    "brand": "LaptopPro Select",
+    "price": 1499999,
+    "compareAt": 1699999,
+    "rank": 60,
+    "isNew": true,
+    "tag": "Nuevo",
+    "short": "Liviana y veloz para estudiar, trabajar y moverte con libertad.",
+    "description": "Liviana y veloz para estudiar, trabajar y moverte con libertad. Una configuraci?n vers?til para estudio, trabajo y proyectos personales. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Notebook de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de notebook; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de notebook; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de notebook; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Pantalla",
+        "14? Full HD IPS"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5 ? 13.? gen."
+      ],
+      [
+        "Memoria",
+        "16 GB DDR5"
+      ],
+      [
+        "Almacenamiento",
+        "512 GB SSD NVMe"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-notebooks-02",
+    "slug": "muestra-notebooks-creatorbook-16",
+    "name": "CreatorBook 16",
+    "category": "notebooks",
+    "categoryLabel": "Notebooks",
+    "brand": "LaptopPro Select",
+    "price": 2499999,
+    "compareAt": 2799999,
+    "rank": 77,
+    "isNew": false,
+    "tag": "Precio especial",
+    "short": "Pantalla amplia y memoria generosa para crear sin interrupciones.",
+    "description": "Pantalla amplia y memoria generosa para crear sin interrupciones. Una configuraci?n vers?til para estudio, trabajo y proyectos personales. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Notebook de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de notebook; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1593642702821-c8da6771f0c6?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de notebook; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de notebook; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Pantalla",
+        "16? 2.5K IPS"
+      ],
+      [
+        "Procesador",
+        "AMD Ryzen 7 ? serie 7000"
+      ],
+      [
+        "Memoria",
+        "16 GB DDR5"
+      ],
+      [
+        "Almacenamiento",
+        "1 TB SSD NVMe"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-notebooks-03",
+    "slug": "muestra-notebooks-workmate-15-pro",
+    "name": "WorkMate 15 Pro",
+    "category": "notebooks",
+    "categoryLabel": "Notebooks",
+    "brand": "LaptopPro Select",
+    "price": 1899999,
+    "compareAt": 2099999,
+    "rank": 64,
+    "isNew": false,
+    "tag": "Precio especial",
+    "short": "Una compa?era confiable para jornadas de trabajo y estudio.",
+    "description": "Una compa?era confiable para jornadas de trabajo y estudio. Una configuraci?n vers?til para estudio, trabajo y proyectos personales. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Notebook de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de notebook; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1603302576837-37561b2e2302?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de notebook; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de notebook; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Pantalla",
+        "15,6? Full HD IPS"
+      ],
+      [
+        "Procesador",
+        "AMD Ryzen 5 ? serie 7000"
+      ],
+      [
+        "Memoria",
+        "16 GB DDR4"
+      ],
+      [
+        "Almacenamiento",
+        "512 GB SSD NVMe"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-notebooks-04",
+    "slug": "muestra-notebooks-novabook-flex-14",
+    "name": "NovaBook Flex 14",
+    "category": "notebooks",
+    "categoryLabel": "Notebooks",
+    "brand": "LaptopPro Select",
+    "price": 1699999,
+    "compareAt": null,
+    "rank": 81,
+    "isNew": true,
+    "tag": "Nuevo",
+    "short": "Dise?o flexible para alternar entre escritura, lectura y videollamadas.",
+    "description": "Dise?o flexible para alternar entre escritura, lectura y videollamadas. Una configuraci?n vers?til para estudio, trabajo y proyectos personales. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Notebook de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de notebook; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1484788984921-03950022c9ef?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de notebook; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de notebook; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Pantalla",
+        "14? OLED WUXGA"
+      ],
+      [
+        "Procesador",
+        "Intel Core Ultra 5"
+      ],
+      [
+        "Memoria",
+        "16 GB LPDDR5"
+      ],
+      [
+        "Almacenamiento",
+        "512 GB SSD NVMe"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-notebooks-05",
+    "slug": "muestra-notebooks-travelmate-air-13",
+    "name": "TravelMate Air 13",
+    "category": "notebooks",
+    "categoryLabel": "Notebooks",
+    "brand": "LaptopPro Select",
+    "price": 1799999,
+    "compareAt": 1999999,
+    "rank": 68,
+    "isNew": false,
+    "tag": "Precio especial",
+    "short": "Formato compacto con autonom?a para trabajar fuera de casa.",
+    "description": "Formato compacto con autonom?a para trabajar fuera de casa. Una configuraci?n vers?til para estudio, trabajo y proyectos personales. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Notebook de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de notebook; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de notebook; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de notebook; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Pantalla",
+        "13,3? WUXGA IPS"
+      ],
+      [
+        "Procesador",
+        "Intel Core i7 ? 13.? gen."
+      ],
+      [
+        "Memoria",
+        "16 GB LPDDR5"
+      ],
+      [
+        "Almacenamiento",
+        "512 GB SSD NVMe"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-notebooks-06",
+    "slug": "muestra-notebooks-corebook-studio-16",
+    "name": "CoreBook Studio 16",
+    "category": "notebooks",
+    "categoryLabel": "Notebooks",
+    "brand": "LaptopPro Select",
+    "price": 2699999,
+    "compareAt": 2999999,
+    "rank": 85,
+    "isNew": false,
+    "tag": "Precio especial",
+    "short": "Rendimiento amplio para edici?n, dise?o y multitarea.",
+    "description": "Rendimiento amplio para edici?n, dise?o y multitarea. Una configuraci?n vers?til para estudio, trabajo y proyectos personales. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Notebook de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de notebook; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1593642702821-c8da6771f0c6?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de notebook; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de notebook; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Pantalla",
+        "16? Full HD IPS"
+      ],
+      [
+        "Procesador",
+        "Intel Core i5 ? 12.? gen."
+      ],
+      [
+        "Memoria",
+        "32 GB DDR5"
+      ],
+      [
+        "Almacenamiento",
+        "1 TB SSD NVMe"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-notebooks-07",
+    "slug": "muestra-notebooks-terrabook-essential-15",
+    "name": "TerraBook Essential 15",
+    "category": "notebooks",
+    "categoryLabel": "Notebooks",
+    "brand": "LaptopPro Select",
+    "price": 1399999,
+    "compareAt": null,
+    "rank": 72,
+    "isNew": true,
+    "tag": "Nuevo",
+    "short": "Todo lo necesario para tus tareas diarias en una pantalla c?moda.",
+    "description": "Todo lo necesario para tus tareas diarias en una pantalla c?moda. Una configuraci?n vers?til para estudio, trabajo y proyectos personales. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Notebook de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de notebook; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1603302576837-37561b2e2302?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de notebook; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de notebook; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Pantalla",
+        "15,6? Full HD antirreflejo"
+      ],
+      [
+        "Procesador",
+        "AMD Ryzen 5 ? serie 5000"
+      ],
+      [
+        "Memoria",
+        "8 GB DDR4"
+      ],
+      [
+        "Almacenamiento",
+        "256 GB SSD NVMe"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-computadoras-01",
+    "slug": "muestra-computadoras-orion-desk-ryzen-5",
+    "name": "Orion Desk Ryzen 5",
+    "category": "computadoras",
+    "categoryLabel": "Computadoras",
+    "brand": "LaptopPro Select",
+    "price": 1799999,
+    "compareAt": 1999999,
+    "rank": 89,
+    "isNew": true,
+    "tag": "Nuevo",
+    "short": "Una configuraci?n equilibrada para el trabajo y el entretenimiento.",
+    "description": "Una configuraci?n equilibrada para el trabajo y el entretenimiento. Configuraci?n de muestra pensada para juegos, creaci?n y multitarea. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Computadora de escritorio de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de computadora de escritorio; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de computadora de escritorio; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1587202372634-32705e3bf49c?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de computadora de escritorio; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Procesador",
+        "AMD Ryzen 5 5600"
+      ],
+      [
+        "Gr?fica",
+        "AMD Radeon integrada"
+      ],
+      [
+        "Memoria",
+        "16 GB DDR4"
+      ],
+      [
+        "Almacenamiento",
+        "1 TB SSD NVMe"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-computadoras-02",
+    "slug": "muestra-computadoras-vector-gamer-rtx-4060",
+    "name": "Vector Gamer RTX 4060",
+    "category": "computadoras",
+    "categoryLabel": "Computadoras",
+    "brand": "LaptopPro Select",
+    "price": 2899999,
+    "compareAt": 3199999,
+    "rank": 76,
+    "isNew": false,
+    "tag": "Precio especial",
+    "short": "Gr?fica dedicada y buen flujo de aire para tu setup gamer.",
+    "description": "Gr?fica dedicada y buen flujo de aire para tu setup gamer. Configuraci?n de muestra pensada para juegos, creaci?n y multitarea. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1587202372634-32705e3bf49c?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Computadora de escritorio de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1587202372634-32705e3bf49c?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de computadora de escritorio; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1593642702821-c8da6771f0c6?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de computadora de escritorio; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de computadora de escritorio; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Procesador",
+        "AMD Ryzen 5 7600"
+      ],
+      [
+        "Gr?fica",
+        "NVIDIA GeForce RTX 4060 ? 8 GB"
+      ],
+      [
+        "Memoria",
+        "16 GB DDR5"
+      ],
+      [
+        "Almacenamiento",
+        "1 TB SSD NVMe"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-computadoras-03",
+    "slug": "muestra-computadoras-studiobox-creator",
+    "name": "StudioBox Creator",
+    "category": "computadoras",
+    "categoryLabel": "Computadoras",
+    "brand": "LaptopPro Select",
+    "price": 3299999,
+    "compareAt": 3599999,
+    "rank": 63,
+    "isNew": false,
+    "tag": "Precio especial",
+    "short": "Potencia para edici?n, dise?o y proyectos de creaci?n.",
+    "description": "Potencia para edici?n, dise?o y proyectos de creaci?n. Configuraci?n de muestra pensada para juegos, creaci?n y multitarea. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Computadora de escritorio de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de computadora de escritorio; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1603302576837-37561b2e2302?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de computadora de escritorio; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de computadora de escritorio; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Procesador",
+        "AMD Ryzen 7 7700"
+      ],
+      [
+        "Gr?fica",
+        "NVIDIA GeForce RTX 4060 ? 8 GB"
+      ],
+      [
+        "Memoria",
+        "32 GB DDR5"
+      ],
+      [
+        "Almacenamiento",
+        "2 TB SSD NVMe"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-computadoras-04",
+    "slug": "muestra-computadoras-compact-office-mini",
+    "name": "Compact Office Mini",
+    "category": "computadoras",
+    "categoryLabel": "Computadoras",
+    "brand": "LaptopPro Select",
+    "price": 999999,
+    "compareAt": null,
+    "rank": 80,
+    "isNew": true,
+    "tag": "Nuevo",
+    "short": "Rendimiento esencial en un formato que libera espacio.",
+    "description": "Rendimiento esencial en un formato que libera espacio. Configuraci?n de muestra pensada para juegos, creaci?n y multitarea. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Computadora de escritorio de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de computadora de escritorio; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1484788984921-03950022c9ef?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de computadora de escritorio; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de computadora de escritorio; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Procesador",
+        "Intel Core i5 ? 13.? gen."
+      ],
+      [
+        "Gr?fica",
+        "Gr?ficos integrados"
+      ],
+      [
+        "Memoria",
+        "16 GB DDR4"
+      ],
+      [
+        "Almacenamiento",
+        "512 GB SSD NVMe"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-computadoras-05",
+    "slug": "muestra-computadoras-nova-tower-i5",
+    "name": "Nova Tower i5",
+    "category": "computadoras",
+    "categoryLabel": "Computadoras",
+    "brand": "LaptopPro Select",
+    "price": 1949999,
+    "compareAt": 2199999,
+    "rank": 67,
+    "isNew": false,
+    "tag": "Precio especial",
+    "short": "Velocidad para aplicaciones de oficina, estudio y uso diario.",
+    "description": "Velocidad para aplicaciones de oficina, estudio y uso diario. Configuraci?n de muestra pensada para juegos, creaci?n y multitarea. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Computadora de escritorio de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de computadora de escritorio; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de computadora de escritorio; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1587202372634-32705e3bf49c?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de computadora de escritorio; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Procesador",
+        "Intel Core i5 ? 14.? gen."
+      ],
+      [
+        "Gr?fica",
+        "NVIDIA GeForce RTX 3050 ? 8 GB"
+      ],
+      [
+        "Memoria",
+        "16 GB DDR5"
+      ],
+      [
+        "Almacenamiento",
+        "1 TB SSD NVMe"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-computadoras-06",
+    "slug": "muestra-computadoras-workstation-core-7",
+    "name": "Workstation Core 7",
+    "category": "computadoras",
+    "categoryLabel": "Computadoras",
+    "brand": "LaptopPro Select",
+    "price": 3599999,
+    "compareAt": 3899999,
+    "rank": 84,
+    "isNew": false,
+    "tag": "Precio especial",
+    "short": "Una estaci?n preparada para cargas de trabajo exigentes.",
+    "description": "Una estaci?n preparada para cargas de trabajo exigentes. Configuraci?n de muestra pensada para juegos, creaci?n y multitarea. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1587202372634-32705e3bf49c?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Computadora de escritorio de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1587202372634-32705e3bf49c?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de computadora de escritorio; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1593642702821-c8da6771f0c6?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de computadora de escritorio; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de computadora de escritorio; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Procesador",
+        "AMD Ryzen 7 ? serie 7000"
+      ],
+      [
+        "Gr?fica",
+        "NVIDIA GeForce RTX 4070 ? 12 GB"
+      ],
+      [
+        "Memoria",
+        "32 GB DDR5"
+      ],
+      [
+        "Almacenamiento",
+        "2 TB SSD NVMe"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-computadoras-07",
+    "slug": "muestra-computadoras-pixel-desk-sff",
+    "name": "Pixel Desk SFF",
+    "category": "computadoras",
+    "categoryLabel": "Computadoras",
+    "brand": "LaptopPro Select",
+    "price": 1199999,
+    "compareAt": null,
+    "rank": 71,
+    "isNew": true,
+    "tag": "Nuevo",
+    "short": "Un equipo compacto para puestos de trabajo modernos.",
+    "description": "Un equipo compacto para puestos de trabajo modernos. Configuraci?n de muestra pensada para juegos, creaci?n y multitarea. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Computadora de escritorio de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de computadora de escritorio; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1603302576837-37561b2e2302?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de computadora de escritorio; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de computadora de escritorio; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Procesador",
+        "Intel Core i5 ? 13.? gen."
+      ],
+      [
+        "Gr?fica",
+        "Gr?ficos integrados"
+      ],
+      [
+        "Memoria",
+        "16 GB DDR4"
+      ],
+      [
+        "Almacenamiento",
+        "512 GB SSD NVMe"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-celulares-01",
+    "slug": "muestra-celulares-astra-m6-128-gb",
+    "name": "Astra M6 128 GB",
+    "category": "celulares",
+    "categoryLabel": "Celulares",
+    "brand": "LaptopPro Select",
+    "price": 649999,
+    "compareAt": 729999,
+    "rank": 88,
+    "isNew": true,
+    "tag": "Nuevo",
+    "short": "Pantalla brillante y espacio c?modo para tus aplicaciones favoritas.",
+    "description": "Pantalla brillante y espacio c?modo para tus aplicaciones favoritas. Una opci?n de muestra para mantenerte conectado y disfrutar contenido en movimiento. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Celular de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de celular; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de celular; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de celular; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Pantalla",
+        "6,5? AMOLED ? 120 Hz"
+      ],
+      [
+        "Memoria / espacio",
+        "6 GB RAM ? 128 GB"
+      ],
+      [
+        "C?mara principal",
+        "50 MP"
+      ],
+      [
+        "Bater?a",
+        "5.000 mAh"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-celulares-02",
+    "slug": "muestra-celulares-lumina-s-pro",
+    "name": "Lumina S Pro",
+    "category": "celulares",
+    "categoryLabel": "Celulares",
+    "brand": "LaptopPro Select",
+    "price": 1399999,
+    "compareAt": 1549999,
+    "rank": 75,
+    "isNew": false,
+    "tag": "Precio especial",
+    "short": "C?mara vers?til y rendimiento ?gil en un dise?o cuidado.",
+    "description": "C?mara vers?til y rendimiento ?gil en un dise?o cuidado. Una opci?n de muestra para mantenerte conectado y disfrutar contenido en movimiento. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Celular de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de celular; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de celular; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de celular; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Pantalla",
+        "6,7? AMOLED ? 120 Hz"
+      ],
+      [
+        "Memoria / espacio",
+        "12 GB RAM ? 256 GB"
+      ],
+      [
+        "C?mara principal",
+        "50 MP con estabilizaci?n"
+      ],
+      [
+        "Bater?a",
+        "5.000 mAh ? carga r?pida"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-celulares-03",
+    "slug": "muestra-celulares-pixelia-note-5-5g",
+    "name": "Pixelia Note 5 5G",
+    "category": "celulares",
+    "categoryLabel": "Celulares",
+    "brand": "LaptopPro Select",
+    "price": 899999,
+    "compareAt": null,
+    "rank": 62,
+    "isNew": false,
+    "tag": null,
+    "short": "Conectividad r?pida y pantalla amplia para crear y compartir.",
+    "description": "Conectividad r?pida y pantalla amplia para crear y compartir. Una opci?n de muestra para mantenerte conectado y disfrutar contenido en movimiento. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Celular de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de celular; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de celular; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de celular; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Pantalla",
+        "6,6? FHD+ ? 120 Hz"
+      ],
+      [
+        "Memoria / espacio",
+        "8 GB RAM ? 256 GB"
+      ],
+      [
+        "C?mara principal",
+        "64 MP"
+      ],
+      [
+        "Bater?a",
+        "5.000 mAh"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-celulares-04",
+    "slug": "muestra-celulares-nova-one-256-gb",
+    "name": "Nova One 256 GB",
+    "category": "celulares",
+    "categoryLabel": "Celulares",
+    "brand": "LaptopPro Select",
+    "price": 1099999,
+    "compareAt": 1249999,
+    "rank": 79,
+    "isNew": true,
+    "tag": "Nuevo",
+    "short": "M?s espacio para fotos, videos y todo lo que us?s a diario.",
+    "description": "M?s espacio para fotos, videos y todo lo que us?s a diario. Una opci?n de muestra para mantenerte conectado y disfrutar contenido en movimiento. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Celular de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de celular; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de celular; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de celular; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Pantalla",
+        "6,5? OLED ? 120 Hz"
+      ],
+      [
+        "Memoria / espacio",
+        "8 GB RAM ? 256 GB"
+      ],
+      [
+        "C?mara principal",
+        "50 MP"
+      ],
+      [
+        "Bater?a",
+        "4.800 mAh ? carga r?pida"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-celulares-05",
+    "slug": "muestra-celulares-terra-x-5g",
+    "name": "Terra X 5G",
+    "category": "celulares",
+    "categoryLabel": "Celulares",
+    "brand": "LaptopPro Select",
+    "price": 799999,
+    "compareAt": 899999,
+    "rank": 66,
+    "isNew": false,
+    "tag": "Precio especial",
+    "short": "Bater?a duradera y conexi?n preparada para redes actuales.",
+    "description": "Bater?a duradera y conexi?n preparada para redes actuales. Una opci?n de muestra para mantenerte conectado y disfrutar contenido en movimiento. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Celular de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de celular; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de celular; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de celular; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Pantalla",
+        "6,6? AMOLED ? 120 Hz"
+      ],
+      [
+        "Memoria / espacio",
+        "8 GB RAM ? 128 GB"
+      ],
+      [
+        "C?mara principal",
+        "50 MP con modo noche"
+      ],
+      [
+        "Bater?a",
+        "5.000 mAh"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-celulares-06",
+    "slug": "muestra-celulares-orion-mini-128-gb",
+    "name": "Orion Mini 128 GB",
+    "category": "celulares",
+    "categoryLabel": "Celulares",
+    "brand": "LaptopPro Select",
+    "price": 579999,
+    "compareAt": null,
+    "rank": 83,
+    "isNew": false,
+    "tag": null,
+    "short": "Tama?o pr?ctico con funciones esenciales para todos los d?as.",
+    "description": "Tama?o pr?ctico con funciones esenciales para todos los d?as. Una opci?n de muestra para mantenerte conectado y disfrutar contenido en movimiento. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Celular de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de celular; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de celular; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de celular; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Pantalla",
+        "6,1? OLED ? 90 Hz"
+      ],
+      [
+        "Memoria / espacio",
+        "6 GB RAM ? 128 GB"
+      ],
+      [
+        "C?mara principal",
+        "48 MP"
+      ],
+      [
+        "Bater?a",
+        "4.500 mAh"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-celulares-07",
+    "slug": "muestra-celulares-zenith-fold-mini",
+    "name": "Zenith Fold Mini",
+    "category": "celulares",
+    "categoryLabel": "Celulares",
+    "brand": "LaptopPro Select",
+    "price": 1599999,
+    "compareAt": 1799999,
+    "rank": 70,
+    "isNew": true,
+    "tag": "Nuevo",
+    "short": "Un formato plegable de referencia que combina portabilidad y pantalla amplia.",
+    "description": "Un formato plegable de referencia que combina portabilidad y pantalla amplia. Una opci?n de muestra para mantenerte conectado y disfrutar contenido en movimiento. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Celular de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de celular; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de celular; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de celular; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Pantalla",
+        "6,8? plegable ? AMOLED"
+      ],
+      [
+        "Memoria / espacio",
+        "12 GB RAM ? 256 GB"
+      ],
+      [
+        "C?mara principal",
+        "50 MP dual"
+      ],
+      [
+        "Bater?a",
+        "4.800 mAh"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-monitores-01",
+    "slug": "muestra-monitores-deskview-fhd-24",
+    "name": "DeskView FHD 24",
+    "category": "monitores",
+    "categoryLabel": "Monitores",
+    "brand": "LaptopPro Select",
+    "price": 389999,
+    "compareAt": 449999,
+    "rank": 87,
+    "isNew": true,
+    "tag": "Nuevo",
+    "short": "El tama?o ideal para estudiar y trabajar con comodidad.",
+    "description": "El tama?o ideal para estudiar y trabajar con comodidad. Una pantalla de muestra para ampliar tu espacio de trabajo y entretenimiento. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Monitor de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de monitor; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1524877641840-b2f6ecde8e63?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de monitor; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1616763355548-1b606f439f86?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de monitor; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Pantalla",
+        "24? IPS"
+      ],
+      [
+        "Resoluci?n",
+        "Full HD ? 1920 ? 1080"
+      ],
+      [
+        "Frecuencia",
+        "100 Hz"
+      ],
+      [
+        "Conexiones",
+        "HDMI ? DisplayPort"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-monitores-02",
+    "slug": "muestra-monitores-colorpro-27-qhd",
+    "name": "ColorPro 27 QHD",
+    "category": "monitores",
+    "categoryLabel": "Monitores",
+    "brand": "LaptopPro Select",
+    "price": 729999,
+    "compareAt": 819999,
+    "rank": 74,
+    "isNew": false,
+    "tag": "Precio especial",
+    "short": "M?s detalle y color para dise?o, edici?n y productividad.",
+    "description": "M?s detalle y color para dise?o, edici?n y productividad. Una pantalla de muestra para ampliar tu espacio de trabajo y entretenimiento. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1616763355548-1b606f439f86?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Monitor de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1616763355548-1b606f439f86?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de monitor; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1547082299-de196ea013d6?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de monitor; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de monitor; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Pantalla",
+        "27? IPS"
+      ],
+      [
+        "Resoluci?n",
+        "QHD ? 2560 ? 1440"
+      ],
+      [
+        "Frecuencia",
+        "100 Hz"
+      ],
+      [
+        "Conexiones",
+        "HDMI ? DisplayPort"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-monitores-03",
+    "slug": "muestra-monitores-gameline-27-165-hz",
+    "name": "GameLine 27 165 Hz",
+    "category": "monitores",
+    "categoryLabel": "Monitores",
+    "brand": "LaptopPro Select",
+    "price": 899999,
+    "compareAt": 999999,
+    "rank": 61,
+    "isNew": false,
+    "tag": "Precio especial",
+    "short": "Movimiento fluido para juegos competitivos y contenido din?mico.",
+    "description": "Movimiento fluido para juegos competitivos y contenido din?mico. Una pantalla de muestra para ampliar tu espacio de trabajo y entretenimiento. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Monitor de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de monitor; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1524877641840-b2f6ecde8e63?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de monitor; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1616763355548-1b606f439f86?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de monitor; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Pantalla",
+        "27? IPS"
+      ],
+      [
+        "Resoluci?n",
+        "QHD ? 2560 ? 1440"
+      ],
+      [
+        "Frecuencia",
+        "165 Hz"
+      ],
+      [
+        "Conexiones",
+        "HDMI ? DisplayPort"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-monitores-04",
+    "slug": "muestra-monitores-ultraview-32-4k",
+    "name": "UltraView 32 4K",
+    "category": "monitores",
+    "categoryLabel": "Monitores",
+    "brand": "LaptopPro Select",
+    "price": 1199999,
+    "compareAt": 1349999,
+    "rank": 78,
+    "isNew": true,
+    "tag": "Nuevo",
+    "short": "Resoluci?n 4K en una pantalla amplia para trabajo y entretenimiento.",
+    "description": "Resoluci?n 4K en una pantalla amplia para trabajo y entretenimiento. Una pantalla de muestra para ampliar tu espacio de trabajo y entretenimiento. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1616763355548-1b606f439f86?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Monitor de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1616763355548-1b606f439f86?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de monitor; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1547082299-de196ea013d6?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de monitor; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de monitor; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Pantalla",
+        "32? VA"
+      ],
+      [
+        "Resoluci?n",
+        "4K UHD ? 3840 ? 2160"
+      ],
+      [
+        "Frecuencia",
+        "60 Hz"
+      ],
+      [
+        "Conexiones",
+        "HDMI ? DisplayPort"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-monitores-05",
+    "slug": "muestra-monitores-curvastudio-34",
+    "name": "CurvaStudio 34",
+    "category": "monitores",
+    "categoryLabel": "Monitores",
+    "brand": "LaptopPro Select",
+    "price": 1499999,
+    "compareAt": 1649999,
+    "rank": 65,
+    "isNew": false,
+    "tag": "Precio especial",
+    "short": "Formato ultra ancho para ampliar tu espacio de trabajo.",
+    "description": "Formato ultra ancho para ampliar tu espacio de trabajo. Una pantalla de muestra para ampliar tu espacio de trabajo y entretenimiento. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Monitor de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de monitor; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1524877641840-b2f6ecde8e63?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de monitor; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1616763355548-1b606f439f86?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de monitor; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Pantalla",
+        "34? VA curvo"
+      ],
+      [
+        "Resoluci?n",
+        "UWQHD ? 3440 ? 1440"
+      ],
+      [
+        "Frecuencia",
+        "100 Hz"
+      ],
+      [
+        "Conexiones",
+        "HDMI ? DisplayPort"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-monitores-06",
+    "slug": "muestra-monitores-vision-24-100-hz",
+    "name": "Vision 24 100 Hz",
+    "category": "monitores",
+    "categoryLabel": "Monitores",
+    "brand": "LaptopPro Select",
+    "price": 429999,
+    "compareAt": null,
+    "rank": 82,
+    "isNew": false,
+    "tag": null,
+    "short": "Imagen fluida y tama?o vers?til para tu escritorio.",
+    "description": "Imagen fluida y tama?o vers?til para tu escritorio. Una pantalla de muestra para ampliar tu espacio de trabajo y entretenimiento. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1616763355548-1b606f439f86?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Monitor de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1616763355548-1b606f439f86?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de monitor; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1547082299-de196ea013d6?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de monitor; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de monitor; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Pantalla",
+        "24? IPS"
+      ],
+      [
+        "Resoluci?n",
+        "Full HD ? 1920 ? 1080"
+      ],
+      [
+        "Frecuencia",
+        "100 Hz"
+      ],
+      [
+        "Conexiones",
+        "HDMI ? DisplayPort"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-monitores-07",
+    "slug": "muestra-monitores-studiopanel-27-4k",
+    "name": "StudioPanel 27 4K",
+    "category": "monitores",
+    "categoryLabel": "Monitores",
+    "brand": "LaptopPro Select",
+    "price": 1099999,
+    "compareAt": 1249999,
+    "rank": 69,
+    "isNew": true,
+    "tag": "Nuevo",
+    "short": "Alta definici?n y color preciso para proyectos visuales.",
+    "description": "Alta definici?n y color preciso para proyectos visuales. Una pantalla de muestra para ampliar tu espacio de trabajo y entretenimiento. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Monitor de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de monitor; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1524877641840-b2f6ecde8e63?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de monitor; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1616763355548-1b606f439f86?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de monitor; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Pantalla",
+        "27? IPS"
+      ],
+      [
+        "Resoluci?n",
+        "4K UHD ? 3840 ? 2160"
+      ],
+      [
+        "Frecuencia",
+        "60 Hz"
+      ],
+      [
+        "Conexiones",
+        "HDMI ? DisplayPort"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-componentes-01",
+    "slug": "muestra-componentes-vortex-ddr5-32-gb",
+    "name": "Vortex DDR5 32 GB",
+    "category": "componentes",
+    "categoryLabel": "Componentes",
+    "brand": "LaptopPro Select",
+    "price": 219999,
+    "compareAt": 249999,
+    "rank": 86,
+    "isNew": true,
+    "tag": "Nuevo",
+    "short": "Memoria r?pida para multitarea, juegos y creaci?n.",
+    "description": "Memoria r?pida para multitarea, juegos y creaci?n. Verific? la compatibilidad con el resto de tu equipo antes de elegir este componente. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Componente para computadora de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de componente para computadora; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de componente para computadora; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de componente para computadora; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Tipo",
+        "Memoria DDR5 ? kit de 2 ? 16 GB"
+      ],
+      [
+        "Compatibilidad",
+        "Plataformas DDR5 compatibles"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-componentes-02",
+    "slug": "muestra-componentes-volt-nvme-1-tb",
+    "name": "Volt NVMe 1 TB",
+    "category": "componentes",
+    "categoryLabel": "Componentes",
+    "brand": "LaptopPro Select",
+    "price": 139999,
+    "compareAt": 159999,
+    "rank": 73,
+    "isNew": false,
+    "tag": "Precio especial",
+    "short": "Almacenamiento ?gil para iniciar aplicaciones y guardar proyectos.",
+    "description": "Almacenamiento ?gil para iniciar aplicaciones y guardar proyectos. Verific? la compatibilidad con el resto de tu equipo antes de elegir este componente. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Componente para computadora de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de componente para computadora; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de componente para computadora; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de componente para computadora; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Tipo",
+        "SSD M.2 NVMe PCIe 4.0"
+      ],
+      [
+        "Compatibilidad",
+        "Ranura M.2 2280 ? PCIe 4.0"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-componentes-03",
+    "slug": "muestra-componentes-core-psu-750-bronze",
+    "name": "Core PSU 750 Bronze",
+    "category": "componentes",
+    "categoryLabel": "Componentes",
+    "brand": "LaptopPro Select",
+    "price": 159999,
+    "compareAt": null,
+    "rank": 60,
+    "isNew": false,
+    "tag": null,
+    "short": "Alimentaci?n estable para una PC de escritorio actual.",
+    "description": "Alimentaci?n estable para una PC de escritorio actual. Verific? la compatibilidad con el resto de tu equipo antes de elegir este componente. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Componente para computadora de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de componente para computadora; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de componente para computadora; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de componente para computadora; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Tipo",
+        "Fuente ATX ? 750 W ? 80 Plus Bronze"
+      ],
+      [
+        "Compatibilidad",
+        "Conectores ATX ? PCIe"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-componentes-04",
+    "slug": "muestra-componentes-nova-b650m-wi-fi",
+    "name": "Nova B650M Wi-Fi",
+    "category": "componentes",
+    "categoryLabel": "Componentes",
+    "brand": "LaptopPro Select",
+    "price": 329999,
+    "compareAt": 369999,
+    "rank": 77,
+    "isNew": true,
+    "tag": "Nuevo",
+    "short": "Una base moderna para armar una configuraci?n AMD compatible.",
+    "description": "Una base moderna para armar una configuraci?n AMD compatible. Verific? la compatibilidad con el resto de tu equipo antes de elegir este componente. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Componente para computadora de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de componente para computadora; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de componente para computadora; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de componente para computadora; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Tipo",
+        "Motherboard micro-ATX ? socket AM5"
+      ],
+      [
+        "Compatibilidad",
+        "Procesadores AMD Ryzen AM5"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-componentes-05",
+    "slug": "muestra-componentes-frost-air-cooler-120",
+    "name": "Frost Air Cooler 120",
+    "category": "componentes",
+    "categoryLabel": "Componentes",
+    "brand": "LaptopPro Select",
+    "price": 89999,
+    "compareAt": null,
+    "rank": 64,
+    "isNew": false,
+    "tag": null,
+    "short": "Refrigeraci?n silenciosa para mantener el equipo en marcha.",
+    "description": "Refrigeraci?n silenciosa para mantener el equipo en marcha. Verific? la compatibilidad con el resto de tu equipo antes de elegir este componente. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Componente para computadora de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de componente para computadora; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de componente para computadora; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de componente para computadora; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Tipo",
+        "Cooler de aire ? ventilador de 120 mm"
+      ],
+      [
+        "Compatibilidad",
+        "Sockets de escritorio compatibles"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-componentes-06",
+    "slug": "muestra-componentes-arcflow-case-mesh",
+    "name": "ArcFlow Case Mesh",
+    "category": "componentes",
+    "categoryLabel": "Componentes",
+    "brand": "LaptopPro Select",
+    "price": 179999,
+    "compareAt": 199999,
+    "rank": 81,
+    "isNew": false,
+    "tag": "Precio especial",
+    "short": "Gabinete ventilado con espacio para ordenar tu armado.",
+    "description": "Gabinete ventilado con espacio para ordenar tu armado. Verific? la compatibilidad con el resto de tu equipo antes de elegir este componente. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Componente para computadora de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de componente para computadora; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de componente para computadora; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de componente para computadora; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Tipo",
+        "Gabinete ATX ? frente mesh"
+      ],
+      [
+        "Compatibilidad",
+        "Placas ATX ? micro-ATX ? mini-ITX"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-componentes-07",
+    "slug": "muestra-componentes-pulse-rtx-4060-8-gb",
+    "name": "Pulse RTX 4060 8 GB",
+    "category": "componentes",
+    "categoryLabel": "Componentes",
+    "brand": "LaptopPro Select",
+    "price": 899999,
+    "compareAt": 999999,
+    "rank": 68,
+    "isNew": true,
+    "tag": "Nuevo",
+    "short": "Gr?fica dedicada para juegos y creaci?n de contenido.",
+    "description": "Gr?fica dedicada para juegos y creaci?n de contenido. Verific? la compatibilidad con el resto de tu equipo antes de elegir este componente. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Componente para computadora de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de componente para computadora; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de componente para computadora; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de componente para computadora; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Tipo",
+        "GPU dedicada ? 8 GB GDDR6"
+      ],
+      [
+        "Compatibilidad",
+        "PCIe x16 ? fuente recomendada 650 W"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-perifericos-01",
+    "slug": "muestra-perifericos-mouse-flux-lite",
+    "name": "Mouse Flux Lite",
+    "category": "perifericos",
+    "categoryLabel": "Perif?ricos",
+    "brand": "LaptopPro Select",
+    "price": 39999,
+    "compareAt": null,
+    "rank": 85,
+    "isNew": true,
+    "tag": "Nuevo",
+    "short": "Control inal?mbrico c?modo para trabajar y estudiar.",
+    "description": "Control inal?mbrico c?modo para trabajar y estudiar. Un accesorio de muestra para complementar tu computadora o notebook. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Perif?rico de computadora de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de perif?rico de computadora; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1595225476474-87563907a212?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de perif?rico de computadora; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de perif?rico de computadora; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Tipo",
+        "Mouse inal?mbrico"
+      ],
+      [
+        "Conexi?n",
+        "Bluetooth ? receptor USB"
+      ],
+      [
+        "Compatibilidad",
+        "Windows ? macOS ? ChromeOS"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-perifericos-02",
+    "slug": "muestra-perifericos-keyline-tkl",
+    "name": "Keyline TKL",
+    "category": "perifericos",
+    "categoryLabel": "Perif?ricos",
+    "brand": "LaptopPro Select",
+    "price": 109999,
+    "compareAt": 124999,
+    "rank": 72,
+    "isNew": false,
+    "tag": "Precio especial",
+    "short": "Teclado compacto que deja espacio libre en tu escritorio.",
+    "description": "Teclado compacto que deja espacio libre en tu escritorio. Un accesorio de muestra para complementar tu computadora o notebook. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Perif?rico de computadora de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de perif?rico de computadora; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de perif?rico de computadora; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de perif?rico de computadora; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Tipo",
+        "Teclado mec?nico TKL"
+      ],
+      [
+        "Conexi?n",
+        "USB-C desmontable"
+      ],
+      [
+        "Compatibilidad",
+        "Windows ? macOS ? ChromeOS"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-perifericos-03",
+    "slug": "muestra-perifericos-webcam-stream-2k",
+    "name": "Webcam Stream 2K",
+    "category": "perifericos",
+    "categoryLabel": "Perif?ricos",
+    "brand": "LaptopPro Select",
+    "price": 119999,
+    "compareAt": 134999,
+    "rank": 89,
+    "isNew": false,
+    "tag": "Precio especial",
+    "short": "Imagen n?tida para videollamadas, clases y transmisiones.",
+    "description": "Imagen n?tida para videollamadas, clases y transmisiones. Un accesorio de muestra para complementar tu computadora o notebook. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Perif?rico de computadora de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de perif?rico de computadora; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1613141411244-0e4ac259d217?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de perif?rico de computadora; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de perif?rico de computadora; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Tipo",
+        "Webcam USB 2K"
+      ],
+      [
+        "Conexi?n",
+        "USB-A ? plug and play"
+      ],
+      [
+        "Compatibilidad",
+        "Windows ? macOS ? ChromeOS"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-perifericos-04",
+    "slug": "muestra-perifericos-hub-usb-c-8-en-1",
+    "name": "Hub USB-C 8 en 1",
+    "category": "perifericos",
+    "categoryLabel": "Perif?ricos",
+    "brand": "LaptopPro Select",
+    "price": 79999,
+    "compareAt": 89999,
+    "rank": 76,
+    "isNew": true,
+    "tag": "Nuevo",
+    "short": "Conecta pantallas, almacenamiento y accesorios desde un solo puerto.",
+    "description": "Conecta pantallas, almacenamiento y accesorios desde un solo puerto. Un accesorio de muestra para complementar tu computadora o notebook. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Perif?rico de computadora de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de perif?rico de computadora; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1595225476474-87563907a212?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de perif?rico de computadora; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de perif?rico de computadora; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Tipo",
+        "Hub USB-C multipuerto"
+      ],
+      [
+        "Conexi?n",
+        "USB-C ? HDMI ? USB-A"
+      ],
+      [
+        "Compatibilidad",
+        "Windows ? macOS ? ChromeOS"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-perifericos-05",
+    "slug": "muestra-perifericos-dock-station-12",
+    "name": "Dock Station 12",
+    "category": "perifericos",
+    "categoryLabel": "Perif?ricos",
+    "brand": "LaptopPro Select",
+    "price": 229999,
+    "compareAt": 259999,
+    "rank": 63,
+    "isNew": false,
+    "tag": "Precio especial",
+    "short": "Expande la conectividad de tu notebook en casa o en la oficina.",
+    "description": "Expande la conectividad de tu notebook en casa o en la oficina. Un accesorio de muestra para complementar tu computadora o notebook. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Perif?rico de computadora de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de perif?rico de computadora; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de perif?rico de computadora; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de perif?rico de computadora; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Tipo",
+        "Docking station de escritorio"
+      ],
+      [
+        "Conexi?n",
+        "USB-C ? HDMI ? Ethernet ? USB-A"
+      ],
+      [
+        "Compatibilidad",
+        "Windows ? macOS ? ChromeOS"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-perifericos-06",
+    "slug": "muestra-perifericos-mousepad-edge-xl",
+    "name": "Mousepad Edge XL",
+    "category": "perifericos",
+    "categoryLabel": "Perif?ricos",
+    "brand": "LaptopPro Select",
+    "price": 34999,
+    "compareAt": null,
+    "rank": 80,
+    "isNew": false,
+    "tag": null,
+    "short": "Superficie amplia para movimientos precisos y c?modos.",
+    "description": "Superficie amplia para movimientos precisos y c?modos. Un accesorio de muestra para complementar tu computadora o notebook. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Perif?rico de computadora de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de perif?rico de computadora; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1613141411244-0e4ac259d217?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de perif?rico de computadora; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de perif?rico de computadora; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Tipo",
+        "Mousepad extendido XL"
+      ],
+      [
+        "Conexi?n",
+        "Superficie textil antideslizante"
+      ],
+      [
+        "Compatibilidad",
+        "Windows ? macOS ? ChromeOS"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-perifericos-07",
+    "slug": "muestra-perifericos-stand-lift-aluminum",
+    "name": "Stand Lift Aluminum",
+    "category": "perifericos",
+    "categoryLabel": "Perif?ricos",
+    "brand": "LaptopPro Select",
+    "price": 59999,
+    "compareAt": 69999,
+    "rank": 67,
+    "isNew": true,
+    "tag": "Nuevo",
+    "short": "Eleva la notebook y organiza mejor tu espacio de trabajo.",
+    "description": "Eleva la notebook y organiza mejor tu espacio de trabajo. Un accesorio de muestra para complementar tu computadora o notebook. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Perif?rico de computadora de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de perif?rico de computadora; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1595225476474-87563907a212?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de perif?rico de computadora; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de perif?rico de computadora; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Tipo",
+        "Soporte de aluminio para notebook"
+      ],
+      [
+        "Conexi?n",
+        "Estructura plegable"
+      ],
+      [
+        "Compatibilidad",
+        "Windows ? macOS ? ChromeOS"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-audio-01",
+    "slug": "muestra-audio-pulse-buds-pro",
+    "name": "Pulse Buds Pro",
+    "category": "audio",
+    "categoryLabel": "Audio",
+    "brand": "LaptopPro Select",
+    "price": 149999,
+    "compareAt": 169999,
+    "rank": 84,
+    "isNew": true,
+    "tag": "Nuevo",
+    "short": "Auriculares compactos con estuche y sonido equilibrado.",
+    "description": "Auriculares compactos con estuche y sonido equilibrado. Un dispositivo de muestra para m?sica, llamadas y entretenimiento cotidiano. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Dispositivo de audio de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de dispositivo de audio; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de dispositivo de audio; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1484704849700-f032a568e944?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de dispositivo de audio; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Formato",
+        "In-ear inal?mbrico"
+      ],
+      [
+        "Conectividad",
+        "Bluetooth 5.3 ? USB-C"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-audio-02",
+    "slug": "muestra-audio-studio-head-wireless",
+    "name": "Studio Head Wireless",
+    "category": "audio",
+    "categoryLabel": "Audio",
+    "brand": "LaptopPro Select",
+    "price": 239999,
+    "compareAt": 269999,
+    "rank": 71,
+    "isNew": false,
+    "tag": "Precio especial",
+    "short": "Comodidad de diadema y libertad inal?mbrica para tu jornada.",
+    "description": "Comodidad de diadema y libertad inal?mbrica para tu jornada. Un dispositivo de muestra para m?sica, llamadas y entretenimiento cotidiano. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1484704849700-f032a568e944?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Dispositivo de audio de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1484704849700-f032a568e944?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de dispositivo de audio; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de dispositivo de audio; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de dispositivo de audio; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Formato",
+        "Diadema inal?mbrica"
+      ],
+      [
+        "Conectividad",
+        "Bluetooth 5.3 ? entrada 3,5 mm"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-audio-03",
+    "slug": "muestra-audio-boom-mini-bluetooth",
+    "name": "Boom Mini Bluetooth",
+    "category": "audio",
+    "categoryLabel": "Audio",
+    "brand": "LaptopPro Select",
+    "price": 89999,
+    "compareAt": null,
+    "rank": 88,
+    "isNew": false,
+    "tag": null,
+    "short": "Un parlante port?til para llevar tu m?sica a todas partes.",
+    "description": "Un parlante port?til para llevar tu m?sica a todas partes. Un dispositivo de muestra para m?sica, llamadas y entretenimiento cotidiano. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Dispositivo de audio de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de dispositivo de audio; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1484704849700-f032a568e944?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de dispositivo de audio; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de dispositivo de audio; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Formato",
+        "Parlante port?til"
+      ],
+      [
+        "Conectividad",
+        "Bluetooth 5.2 ? USB-C"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-audio-04",
+    "slug": "muestra-audio-mic-stream-usb-c",
+    "name": "Mic Stream USB-C",
+    "category": "audio",
+    "categoryLabel": "Audio",
+    "brand": "LaptopPro Select",
+    "price": 129999,
+    "compareAt": 149999,
+    "rank": 75,
+    "isNew": true,
+    "tag": "Nuevo",
+    "short": "Voz clara y conexi?n simple para crear desde tu escritorio.",
+    "description": "Voz clara y conexi?n simple para crear desde tu escritorio. Un dispositivo de muestra para m?sica, llamadas y entretenimiento cotidiano. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Dispositivo de audio de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de dispositivo de audio; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de dispositivo de audio; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1484704849700-f032a568e944?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de dispositivo de audio; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Formato",
+        "Micr?fono USB-C"
+      ],
+      [
+        "Conectividad",
+        "USB-C ? monitoreo de auriculares"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-audio-05",
+    "slug": "muestra-audio-soundbar-wave-2-1",
+    "name": "Soundbar Wave 2.1",
+    "category": "audio",
+    "categoryLabel": "Audio",
+    "brand": "LaptopPro Select",
+    "price": 299999,
+    "compareAt": 339999,
+    "rank": 62,
+    "isNew": false,
+    "tag": "Precio especial",
+    "short": "Mejora el audio de pel?culas, juegos y m?sica en casa.",
+    "description": "Mejora el audio de pel?culas, juegos y m?sica en casa. Un dispositivo de muestra para m?sica, llamadas y entretenimiento cotidiano. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1484704849700-f032a568e944?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Dispositivo de audio de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1484704849700-f032a568e944?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de dispositivo de audio; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de dispositivo de audio; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de dispositivo de audio; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Formato",
+        "Barra de sonido 2.1"
+      ],
+      [
+        "Conectividad",
+        "HDMI ARC ? Bluetooth ? ?ptica"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-audio-06",
+    "slug": "muestra-audio-clip-speaker-go",
+    "name": "Clip Speaker Go",
+    "category": "audio",
+    "categoryLabel": "Audio",
+    "brand": "LaptopPro Select",
+    "price": 54999,
+    "compareAt": null,
+    "rank": 79,
+    "isNew": false,
+    "tag": null,
+    "short": "Audio inal?mbrico liviano para acompa?arte en movimiento.",
+    "description": "Audio inal?mbrico liviano para acompa?arte en movimiento. Un dispositivo de muestra para m?sica, llamadas y entretenimiento cotidiano. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Dispositivo de audio de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de dispositivo de audio; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1484704849700-f032a568e944?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de dispositivo de audio; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de dispositivo de audio; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Formato",
+        "Parlante compacto con clip"
+      ],
+      [
+        "Conectividad",
+        "Bluetooth 5.2"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-audio-07",
+    "slug": "muestra-audio-quietpods-anc",
+    "name": "QuietPods ANC",
+    "category": "audio",
+    "categoryLabel": "Audio",
+    "brand": "LaptopPro Select",
+    "price": 199999,
+    "compareAt": 229999,
+    "rank": 66,
+    "isNew": true,
+    "tag": "Nuevo",
+    "short": "Cancelaci?n de ruido y ajuste c?modo para concentrarte.",
+    "description": "Cancelaci?n de ruido y ajuste c?modo para concentrarte. Un dispositivo de muestra para m?sica, llamadas y entretenimiento cotidiano. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Dispositivo de audio de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de dispositivo de audio; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de dispositivo de audio; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1484704849700-f032a568e944?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de dispositivo de audio; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Formato",
+        "In-ear con cancelaci?n activa"
+      ],
+      [
+        "Conectividad",
+        "Bluetooth 5.3 ? multipunto"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-smart-home-01",
+    "slug": "muestra-smart-home-homecam-indoor-2k",
+    "name": "HomeCam Indoor 2K",
+    "category": "smart-home",
+    "categoryLabel": "Casa inteligente",
+    "brand": "LaptopPro Select",
+    "price": 119999,
+    "compareAt": 139999,
+    "rank": 83,
+    "isNew": true,
+    "tag": "Nuevo",
+    "short": "Mira tus espacios en alta definici?n desde la aplicaci?n compatible.",
+    "description": "Mira tus espacios en alta definici?n desde la aplicaci?n compatible. Verific? la compatibilidad con tu red y ecosistema antes de instalarlo. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1543512214-318c7553f230?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Dispositivo para el hogar inteligente de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1543512214-318c7553f230?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de dispositivo para el hogar inteligente; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de dispositivo para el hogar inteligente; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1589003077984-894e133dabab?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de dispositivo para el hogar inteligente; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Tipo",
+        "C?mara interior Wi-Fi"
+      ],
+      [
+        "Conectividad",
+        "Wi-Fi 2,4 GHz"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-smart-home-02",
+    "slug": "muestra-smart-home-kit-luma-smart-bulbs",
+    "name": "Kit Luma Smart Bulbs",
+    "category": "smart-home",
+    "categoryLabel": "Casa inteligente",
+    "brand": "LaptopPro Select",
+    "price": 89999,
+    "compareAt": null,
+    "rank": 70,
+    "isNew": false,
+    "tag": null,
+    "short": "Ajusta la iluminaci?n y programa escenas desde el celular.",
+    "description": "Ajusta la iluminaci?n y programa escenas desde el celular. Verific? la compatibilidad con tu red y ecosistema antes de instalarlo. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1589003077984-894e133dabab?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Dispositivo para el hogar inteligente de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1589003077984-894e133dabab?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de dispositivo para el hogar inteligente; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1543512214-318c7553f230?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de dispositivo para el hogar inteligente; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de dispositivo para el hogar inteligente; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Tipo",
+        "Kit de 2 l?mparas inteligentes"
+      ],
+      [
+        "Conectividad",
+        "Wi-Fi ? Bluetooth"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-smart-home-03",
+    "slug": "muestra-smart-home-router-mesh-ax3000",
+    "name": "Router Mesh AX3000",
+    "category": "smart-home",
+    "categoryLabel": "Casa inteligente",
+    "brand": "LaptopPro Select",
+    "price": 269999,
+    "compareAt": 299999,
+    "rank": 87,
+    "isNew": false,
+    "tag": "Precio especial",
+    "short": "Ampl?a la cobertura Wi-Fi para conectar m?s habitaciones.",
+    "description": "Ampl?a la cobertura Wi-Fi para conectar m?s habitaciones. Verific? la compatibilidad con tu red y ecosistema antes de instalarlo. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Dispositivo para el hogar inteligente de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de dispositivo para el hogar inteligente; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1589003077984-894e133dabab?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de dispositivo para el hogar inteligente; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1543512214-318c7553f230?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de dispositivo para el hogar inteligente; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Tipo",
+        "Sistema Wi-Fi mesh AX3000"
+      ],
+      [
+        "Conectividad",
+        "Wi-Fi 6 ? doble banda"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-smart-home-04",
+    "slug": "muestra-smart-home-home-hub-mini",
+    "name": "Home Hub Mini",
+    "category": "smart-home",
+    "categoryLabel": "Casa inteligente",
+    "brand": "LaptopPro Select",
+    "price": 159999,
+    "compareAt": 179999,
+    "rank": 74,
+    "isNew": true,
+    "tag": "Nuevo",
+    "short": "Centraliza controles compatibles en un formato compacto.",
+    "description": "Centraliza controles compatibles en un formato compacto. Verific? la compatibilidad con tu red y ecosistema antes de instalarlo. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1543512214-318c7553f230?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Dispositivo para el hogar inteligente de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1543512214-318c7553f230?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de dispositivo para el hogar inteligente; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de dispositivo para el hogar inteligente; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1589003077984-894e133dabab?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de dispositivo para el hogar inteligente; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Tipo",
+        "Hub compacto para automatizaci?n"
+      ],
+      [
+        "Conectividad",
+        "Wi-Fi ? Bluetooth"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-smart-home-05",
+    "slug": "muestra-smart-home-smart-plug-duo",
+    "name": "Smart Plug Duo",
+    "category": "smart-home",
+    "categoryLabel": "Casa inteligente",
+    "brand": "LaptopPro Select",
+    "price": 49999,
+    "compareAt": null,
+    "rank": 61,
+    "isNew": false,
+    "tag": null,
+    "short": "Programa y controla dos equipos desde una app compatible.",
+    "description": "Programa y controla dos equipos desde una app compatible. Verific? la compatibilidad con tu red y ecosistema antes de instalarlo. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1589003077984-894e133dabab?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Dispositivo para el hogar inteligente de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1589003077984-894e133dabab?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de dispositivo para el hogar inteligente; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1543512214-318c7553f230?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de dispositivo para el hogar inteligente; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de dispositivo para el hogar inteligente; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Tipo",
+        "Enchufe inteligente ? pack de 2"
+      ],
+      [
+        "Conectividad",
+        "Wi-Fi 2,4 GHz"
+      ]
+    ]
+  },
+  {
+    "id": "muestra-smart-home-06",
+    "slug": "muestra-smart-home-sensor-climate-wi-fi",
+    "name": "Sensor Climate Wi-Fi",
+    "category": "smart-home",
+    "categoryLabel": "Casa inteligente",
+    "brand": "LaptopPro Select",
+    "price": 79999,
+    "compareAt": 89999,
+    "rank": 78,
+    "isNew": false,
+    "tag": "Precio especial",
+    "short": "Consulta temperatura y humedad de tus ambientes en el tel?fono.",
+    "description": "Consulta temperatura y humedad de tus ambientes en el tel?fono. Verific? la compatibilidad con tu red y ecosistema antes de instalarlo. Las caracter?sticas y los precios se presentan a modo de ejemplo.",
+    "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=1000&q=82",
+    "alt": "Dispositivo para el hogar inteligente de referencia; imagen ilustrativa del producto.",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 1 de referencia de dispositivo para el hogar inteligente; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1589003077984-894e133dabab?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 2 de referencia de dispositivo para el hogar inteligente; imagen ilustrativa."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1543512214-318c7553f230?auto=format&fit=crop&w=1200&q=82",
+        "alt": "Vista 3 de referencia de dispositivo para el hogar inteligente; imagen ilustrativa."
+      }
+    ],
+    "specs": [
+      [
+        "Tipo",
+        "Sensor de temperatura y humedad"
+      ],
+      [
+        "Conectividad",
+        "Wi-Fi 2,4 GHz"
+      ]
+    ]
+  }
+]

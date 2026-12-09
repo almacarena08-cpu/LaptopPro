@@ -59,24 +59,13 @@ $pageTitle = 'Crear cuenta | LaptopPro';
 $pageDescription = 'Registrate en LaptopPro para guardar direcciones y consultar tus pedidos de demostración.';
 $pageCanonical = absolute_url('/cuenta/registro.php');
 $noIndex = true;
-$crumbs = [['label' => 'Inicio', 'path' => '/'], ['label' => 'Ingresar', 'path' => '/cuenta/ingresar.php'], ['label' => 'Crear cuenta', 'path' => null]];
+$authPage = true;
+$authMode = 'register';
+$loginErrors = [];
+$registerErrors = $errors;
+$registerValues = $values;
+$identifier = '';
 require dirname(__DIR__) . '/includes/header.php';
 ?>
-<main id="main"><div class="container narrow">
-  <?php render_breadcrumb($crumbs); ?>
-  <header class="page-intro"><p class="eyebrow">Tu espacio LaptopPro</p><h1>Crear cuenta</h1><p>Guardá tus direcciones y encontrá el historial de tus pedidos en un solo lugar.</p></header>
-  <section class="contact-form-card account-form-card"><h2>Registrate</h2><p>Usá un correo y una contraseña que puedas recordar. La contraseña se guarda protegida.</p>
-    <?php if ($errors !== []): ?><div class="form-errors" role="alert"><strong>Revisá estos datos:</strong><ul><?php foreach ($errors as $error): ?><li><?= h($error) ?></li><?php endforeach; ?></ul></div><?php endif; ?>
-    <form action="<?= h(url('/cuenta/registro.php')) ?>" method="post" class="form-grid" autocomplete="on"><?= csrf_field() ?><input type="hidden" name="next" value="<?= h($next) ?>">
-      <div class="field"><label for="full-name">Nombre y apellido</label><input id="full-name" name="full_name" type="text" maxlength="100" autocomplete="name" required value="<?= h($values['full_name']) ?>"></div>
-      <div class="field"><label for="username">Nombre de usuario</label><input id="username" name="username" type="text" minlength="3" maxlength="30" pattern="[A-Za-z0-9_.-]{3,30}" autocomplete="username" required value="<?= h($values['username']) ?>"><small>3–30 caracteres, sin espacios.</small></div>
-      <div class="field field--full"><label for="email">Correo electrónico</label><input id="email" name="email" type="email" maxlength="160" autocomplete="email" required value="<?= h($values['email']) ?>"></div>
-      <div class="field"><label for="password">Contraseña</label><input id="password" name="password" type="password" minlength="10" maxlength="72" autocomplete="new-password" required><small>Al menos 10 caracteres.</small></div>
-      <div class="field"><label for="password-confirmation">Repetí la contraseña</label><input id="password-confirmation" name="password_confirmation" type="password" minlength="10" maxlength="72" autocomplete="new-password" required></div>
-      <div class="field field--full"><button class="button button--primary" type="submit">Crear mi cuenta</button></div>
-    </form>
-    <p class="account-switch">¿Ya tenés cuenta? <a href="<?= h(url('/cuenta/ingresar.php?next=' . rawurlencode($next))) ?>">Ingresá</a>.</p>
-  </section>
-  <p class="account-private-note">Para probar la tienda, usá datos ficticios. Las direcciones se guardan en la base local de XAMPP.</p>
-</div></main>
+<?php require dirname(__DIR__) . '/includes/auth-switcher.php'; ?>
 <?php require dirname(__DIR__) . '/includes/footer.php'; ?>
