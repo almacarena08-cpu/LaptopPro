@@ -25,7 +25,7 @@ $navItems = [
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#10254a">
+  <meta name="theme-color" content="#ffffff">
   <meta name="description" content="<?= h($pageDescription) ?>">
   <?php if (!empty($noIndex)): ?><meta name="robots" content="noindex,follow"><?php endif; ?>
   <link rel="canonical" href="<?= h($pageCanonical) ?>">

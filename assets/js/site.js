@@ -46,7 +46,6 @@ document.querySelectorAll('[data-carousel]').forEach((carousel) => {
   let activeIndex = Math.max(0, slides.findIndex((slide) => !slide.hidden));
   let timer = 0;
   let paused = false;
-  let interacting = false;
 
   const showSlide = (index) => {
     activeIndex = (index + slides.length) % slides.length;
@@ -65,8 +64,8 @@ document.querySelectorAll('[data-carousel]').forEach((carousel) => {
 
   const start = () => {
     stop();
-    if (paused || interacting || document.hidden || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    timer = window.setInterval(() => showSlide(activeIndex + 1), 5500);
+    if (paused || document.hidden || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    timer = window.setInterval(() => showSlide(activeIndex + 1), 4500);
   };
 
   previous?.addEventListener('click', () => {
@@ -86,23 +85,6 @@ document.querySelectorAll('[data-carousel]').forEach((carousel) => {
     toggle.setAttribute('aria-pressed', String(paused));
     toggle.setAttribute('aria-label', paused ? 'Reanudar carrusel' : 'Pausar carrusel');
     toggle.textContent = paused ? '▶' : 'Ⅱ';
-    start();
-  });
-  carousel.addEventListener('mouseenter', () => {
-    interacting = true;
-    stop();
-  });
-  carousel.addEventListener('mouseleave', () => {
-    interacting = false;
-    start();
-  });
-  carousel.addEventListener('focusin', () => {
-    interacting = true;
-    stop();
-  });
-  carousel.addEventListener('focusout', (event) => {
-    if (carousel.contains(event.relatedTarget)) return;
-    interacting = false;
     start();
   });
   document.addEventListener('visibilitychange', start);
