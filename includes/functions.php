@@ -143,6 +143,113 @@ function current_user(): ?array
     return $user;
 }
 
+function guest_wishlist_ids(): array
+{
+    $sessionWishlist = is_array($_SESSION['wishlist'] ?? null) ? $_SESSION['wishlist'] : [];
+    $ids = [];
+    foreach ($sessionWishlist as $key => $value) {
+        $id = is_string($key) ? $key : (is_string($value) ? $value : '');
+        if ($id !== '' && preg_match('/^[A-Za-z0-9_-]{1,80}$/D', $id)) {
+            $ids[$id] = true;
+        }
+    }
+    $_SESSION['wishlist'] = $ids;
+    return array_keys($ids);
+}
+
+function merge_guest_wishlist(int $userId): void
+{
+    $guestIds = guest_wishlist_ids();
+    if ($guestIds !== []) {
+        $activeProducts = (new \Nexora\DAO\ProductDAO(db()))->findActiveByIds($guestIds);
+        (new \Nexora\DAO\WishlistDAO(db()))->addMany($userId, array_keys($activeProducts));
+    }
+    unset($_SESSION['wishlist']);
+}
+
+function get_wishlist_ids(): array
+{
+    $user = current_user();
+    if ($user === null) {
+        return guest_wishlist_ids();
+    }
+
+    static $cache = [];
+    $userId = (int) $user['id'];
+    if (!array_key_exists($userId, $cache)) {
+        merge_guest_wishlist($userId);
+        $cache[$userId] = (new \Nexora\DAO\WishlistDAO(db()))->findActiveProductIds($userId);
+    }
+    return $cache[$userId];
+}
+
+function is_product_wishlisted(string $productId): bool
+{
+    return in_array($productId, get_wishlist_ids(), true);
+}
+
+function set_wishlist_saved(string $productId, bool $saved): int
+{
+    $user = current_user();
+    if ($user !== null) {
+        $userId = (int) $user['id'];
+        $wishlist = new \Nexora\DAO\WishlistDAO(db());
+        if ($saved) {
+            $wishlist->add($userId, $productId);
+        } else {
+            $wishlist->remove($userId, $productId);
+        }
+        return $wishlist->countActiveByUser($userId);
+    }
+
+    $ids = array_fill_keys(guest_wishlist_ids(), true);
+    if ($saved) {
+        $ids[$productId] = true;
+    } else {
+        unset($ids[$productId]);
+    }
+    $_SESSION['wishlist'] = $ids;
+    return count($ids);
+}
+
+function get_wishlist_products(): array
+{
+    $user = current_user();
+    if ($user !== null) {
+        get_wishlist_ids();
+        return (new \Nexora\DAO\WishlistDAO(db()))->findActiveProductsByUser((int) $user['id']);
+    }
+
+    $ids = get_wishlist_ids();
+    if ($ids === []) {
+        return [];
+    }
+    $products = (new \Nexora\DAO\ProductDAO(db()))->findActiveByIds($ids);
+    $orderedProducts = [];
+    foreach ($ids as $id) {
+        if (isset($products[$id])) {
+            $orderedProducts[] = $products[$id];
+        }
+    }
+    return $orderedProducts;
+}
+
+function wishlist_button_markup(array $product, string $variant = ''): string
+{
+    $productId = (string) $product['id'];
+    $productName = (string) $product['name'];
+    $saved = is_product_wishlisted($productId);
+    $class = 'wishlist-toggle' . ($saved ? ' is-saved' : '') . ($variant !== '' ? ' wishlist-toggle--' . h($variant) : '');
+    $label = ($saved ? 'Quitar ' . $productName . ' de' : 'Guardar ' . $productName . ' en') . ' la lista de deseos';
+    $returnTo = safe_return_path((string) ($_SERVER['REQUEST_URI'] ?? '/'), '/');
+
+    return '<form class="wishlist-toggle-form" data-wishlist-form action="' . h(url('/carrito/')) . '" method="post">'
+        . csrf_field()
+        . '<input type="hidden" name="action" value="wishlist-toggle"><input type="hidden" name="product_id" value="' . h($productId) . '"><input type="hidden" name="product_name" value="' . h($productName) . '"><input type="hidden" name="return_to" value="' . h($returnTo) . '">'
+        . '<button class="' . $class . '" type="submit" aria-label="' . h($label) . '" aria-pressed="' . ($saved ? 'true' : 'false') . '" data-wishlist-button>'
+        . icon('heart', 18) . '<span class="visually-hidden" data-wishlist-feedback></span></button></form>';
+}
+
 function require_login(string $next = '/cuenta/'): array
 {
     $user = current_user();
@@ -269,11 +376,12 @@ function product_card(array $product): string
     $stockText = $available ? ($stock <= 3 ? 'Quedan ' . $stock : 'Disponible') : 'Agotado';
     $stockClass = $available ? 'stock-note' : 'stock-note stock-note--empty';
     $imageUrl = product_image_url($product);
+    $wishlistButton = wishlist_button_markup($product);
     $addForm = $available
         ? '<form action="' . h(url('/carrito/')) . '" method="post">' . csrf_field() . '<input type="hidden" name="action" value="add"><input type="hidden" name="product_id" value="' . h($product['id']) . '"><input type="hidden" name="quantity" value="1"><button class="product-add" type="submit" aria-label="Agregar ' . h($product['name']) . ' al carrito">' . icon('plus', 18) . '</button></form>'
         : '<span class="product-add product-add--disabled" aria-label="Producto agotado">' . icon('close', 17) . '</span>';
     $href = url('/producto/' . rawurlencode((string) $product['slug']) . '/');
-    return '<article class="product-card"><a class="product-image-link" href="' . h($href) . '" aria-label="Ver ' . h($product['name']) . '">' . $tagMarkup . '<img src="' . h($imageUrl) . '" alt="' . h($product['image_alt']) . '" width="640" height="520" loading="lazy" decoding="async"></a><div class="product-info"><span class="product-category">' . h($product['category_name']) . '</span><a class="product-title" href="' . h($href) . '">' . h($product['name']) . '</a><p class="product-short">' . h($product['short_description']) . '</p><div class="product-prices"><span class="price-now">' . money_ars($product['price']) . '</span>' . $compare . '<span class="price-unit">ARS</span></div><div class="product-bottom"><span class="' . $stockClass . '"><span class="stock-dot"></span>' . h($stockText) . '</span>' . $addForm . '</div></div></article>';
+    return '<article class="product-card"><a class="product-image-link" href="' . h($href) . '" aria-label="Ver ' . h($product['name']) . '">' . $tagMarkup . '<img src="' . h($imageUrl) . '" alt="' . h($product['image_alt']) . '" width="640" height="520" loading="lazy" decoding="async"></a>' . $wishlistButton . '<div class="product-info"><span class="product-category">' . h($product['category_name']) . '</span><a class="product-title" href="' . h($href) . '">' . h($product['name']) . '</a><p class="product-short">' . h($product['short_description']) . '</p><div class="product-prices"><span class="price-now">' . money_ars($product['price']) . '</span>' . $compare . '<span class="price-unit">ARS</span></div><div class="product-bottom"><span class="' . $stockClass . '"><span class="stock-dot"></span>' . h($stockText) . '</span>' . $addForm . '</div></div></article>';
 }
 
 function breadcrumb_schema(array $items): array

@@ -7,7 +7,7 @@ Tienda de tecnología de demostración en PHP 8 y MySQL/MariaDB. El catálogo, l
 1. Copiá la carpeta `nexora` completa a `C:\xampp\htdocs\nexora`.
 2. Abrí XAMPP Control Panel e iniciá **Apache** y **MySQL**.
 3. En `http://localhost/phpmyadmin/`, importá `database/nexora.sql`. Si ya usabas una versión anterior, hacé una copia de la base primero y luego importá este archivo: crea las tablas nuevas sin borrar productos ni cuentas existentes.
-4. Si estás actualizando una base anterior, ejecutá esta revisión desde una consola de Windows para agregar la columna de inventario solo si hace falta:
+4. Si estás actualizando una base anterior, ejecutá esta revisión desde una consola de Windows para agregar el inventario y la lista de deseos sin borrar datos existentes:
 
    ```powershell
    C:\xampp\php\php.exe C:\xampp\htdocs\nexora\database\migrate.php
@@ -28,6 +28,7 @@ El usuario y contraseña de MySQL están en `config/database.php`. La configurac
 - Inicio, categorías, catálogo, búsqueda, filtros combinables, ordenamiento y paginación consultan productos en la base.
 - Cada ficha usa un slug limpio (`/producto/<slug>/`) y carga precio, galería y especificaciones desde MySQL.
 - El carrito mantiene cantidades en una sesión PHP y vuelve a consultar precios actuales en la base.
+- La lista de deseos guarda los productos marcados con el corazón en MySQL para cuentas registradas y en la sesión para visitantes; al ingresar se combinan ambas listas.
 - Registro, inicio de sesión con usuario o correo, cierre de sesión y eliminación de cuenta.
 - Contraseñas protegidas con el hash de PHP; los formularios usan token CSRF.
 - Libreta de direcciones con nombre de quien recibe, teléfono, calle, número, piso/departamento, barrio, ciudad, provincia, código postal e indicaciones. Las direcciones archivadas quedan en el historial.
@@ -44,7 +45,7 @@ El usuario y contraseña de MySQL están en `config/database.php`. La configurac
 - `database/seed.php`: importa los productos de `content/products.json`.
 - `config/app.php`: nombre, ruta local y URL base del sitio.
 - `config/database.php`: conexión PDO para MySQL.
-- `app/DAO/`: acceso a categorías, productos, usuarios, direcciones, pedidos, contacto y newsletter mediante PDO.
+- `app/DAO/`: acceso a categorías, productos, usuarios, direcciones, lista de deseos, pedidos, contacto y newsletter mediante PDO.
 - `app/Services/CheckoutService.php`: reglas y transacción de checkout; coordina los DAO para guardar pedido, detalles, dirección e inventario.
 - `app/Database/Connection.php`: conexión PDO compartida por las páginas, el importador y la migración local.
 - `app/autoload.php`: carga automática de clases de la aplicación.

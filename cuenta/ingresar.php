@@ -20,6 +20,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     } else {
         session_regenerate_id(true);
         $_SESSION['user_id'] = (int) $account['id'];
+        merge_guest_wishlist((int) $account['id']);
         unset($_SESSION['login_next']);
         set_flash('Ingresaste a tu cuenta.');
         redirect($next);

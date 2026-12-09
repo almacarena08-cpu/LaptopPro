@@ -18,6 +18,7 @@ final class SchemaDAO
             'SELECT id, stock_quantity FROM products LIMIT 0',
             'SELECT id FROM users LIMIT 0',
             'SELECT id FROM user_addresses LIMIT 0',
+            'SELECT user_id, product_id FROM wishlist_items LIMIT 0',
             'SELECT id FROM orders LIMIT 0',
             'SELECT id FROM order_items LIMIT 0',
         ] as $statement) {

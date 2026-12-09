@@ -53,7 +53,7 @@ $categorySlugs = array_column($categories, 'slug');
 $categoryCards = array_values(array_filter($categoryCards, static fn(array $item): bool => in_array($item['slug'], $categorySlugs, true) && isset($productsByCategory[$item['slug']])));
 $dealProduct = $productsByCategory['computadoras'] ?? ($featuredProducts[0] ?? null);
 $structuredData = [
-    ['@type' => 'Organization', '@id' => absolute_url('/#organization'), 'name' => APP_NAME, 'url' => absolute_url('/'), 'logo' => absolute_url('/assets/images/laptoppro-mark.svg'), 'description' => 'Technology retail portfolio demonstration.'],
+    ['@type' => 'Organization', '@id' => absolute_url('/#organization'), 'name' => APP_NAME, 'url' => absolute_url('/'), 'logo' => absolute_url('/assets/images/laptoppro-logo-brand.png'), 'description' => 'Technology retail portfolio demonstration.'],
     ['@type' => 'WebSite', '@id' => absolute_url('/#website'), 'url' => absolute_url('/'), 'name' => APP_NAME, 'inLanguage' => 'es-AR', 'publisher' => ['@id' => absolute_url('/#organization')], 'potentialAction' => ['@type' => 'SearchAction', 'target' => absolute_url('/catalogo/') . '?q={search_term_string}', 'query-input' => 'required name=search_term_string']],
     ['@type' => 'WebPage', 'name' => $pageTitle, 'description' => $pageDescription, 'url' => absolute_url('/')],
 ];

@@ -6,6 +6,7 @@ $pageImage = $pageImage ?? absolute_url('/assets/images/hero-laptop-photo.png');
 $active = $active ?? '';
 $structuredData = $structuredData ?? [];
 $cartQuantity = array_sum(array_map('intval', $_SESSION['cart'] ?? []));
+$wishlistQuantity = count(get_wishlist_ids());
 $headerUser = current_user();
 $headerQuery = is_string($_GET['q'] ?? null) ? $_GET['q'] : '';
 $headerCategory = is_string($_GET['category'] ?? null) ? $_GET['category'] : '';
@@ -61,8 +62,7 @@ $navItems = [
   <header class="lp-site-header">
     <div class="lp-container lp-header-main">
       <a class="lp-brand" href="<?= h(url('/')) ?>" aria-label="Inicio de LaptopPro">
-        <img src="<?= h(url('/assets/images/laptoppro-mark.svg')) ?>" alt="" width="40" height="40">
-        <span><strong>Laptop<span>Pro</span></strong><small>TECNOLOGÍA PARA TUS IDEAS</small></span>
+        <img src="<?= h(url('/assets/images/laptoppro-logo-brand.png')) ?>" alt="" width="794" height="192">
       </a>
       <form class="lp-search" action="<?= h(url('/catalogo/')) ?>" method="get" role="search" aria-label="Buscar productos">
         <label class="visually-hidden" for="search-desktop">Buscar productos</label>
@@ -82,7 +82,7 @@ $navItems = [
       </form>
       <div class="lp-header-tools">
         <a class="lp-tool lp-tool--compare" href="<?= h(url('/catalogo/')) ?>"><?= icon('compare', 19) ?><span>Catálogo</span></a>
-        <a class="lp-tool lp-tool--wishlist" href="<?= h(url('/cuenta/pedidos.php')) ?>"><?= icon('heart', 19) ?><span>Pedidos</span></a>
+        <a class="lp-tool lp-tool--wishlist" href="<?= h(url('/carrito/?vista=deseos')) ?>" aria-label="Lista de deseos<?= $wishlistQuantity > 0 ? ', ' . $wishlistQuantity . ' productos' : '' ?>"><?= icon('heart', 19) ?><span>Favoritos</span><span class="lp-wishlist-badge" data-wishlist-count<?= $wishlistQuantity === 0 ? ' hidden' : '' ?>><?= $wishlistQuantity ?></span></a>
         <a class="lp-tool lp-tool--cart" href="<?= h(url('/carrito/')) ?>" aria-label="Carrito<?= $cartQuantity > 0 ? ', ' . $cartQuantity . ' productos' : ', vacío' ?>"><?= icon('cart', 20) ?><span>Carrito</span><span class="lp-cart-badge" data-cart-count<?= $cartQuantity === 0 ? ' hidden' : '' ?>><?= $cartQuantity ?></span></a>
         <a class="lp-tool lp-tool--signin" href="<?= h(url($headerUser ? '/cuenta/' : '/cuenta/ingresar.php')) ?>"><?= icon('user', 19) ?><span><?= $headerUser ? 'Mi cuenta' : 'Ingresar' ?></span></a>
         <button class="lp-icon-button lp-search-toggle" id="search-mobile-toggle" type="button" aria-label="Abrir búsqueda" aria-expanded="false" aria-controls="mobile-search"><?= icon('search', 20) ?></button>

@@ -170,3 +170,53 @@ const syncCareerRole = () => {
 careerInterest?.addEventListener('change', syncCareerRole);
 syncCareerRole();
 
+document.querySelectorAll('[data-wishlist-form]').forEach((form) => {
+  form.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    const button = form.querySelector('[data-wishlist-button]');
+    if (!button || button.disabled) return;
+
+    button.disabled = true;
+    try {
+      const response = await fetch(form.action, {
+        method: 'POST',
+        body: new FormData(form),
+        credentials: 'same-origin',
+        headers: { Accept: 'application/json', 'X-Requested-With': 'XMLHttpRequest' },
+      });
+      const result = await response.json();
+      if (!response.ok || !result.success) throw new Error(result.message || 'No se pudo actualizar la lista.');
+
+      const productName = form.elements.product_name?.value || 'este producto';
+      button.classList.toggle('is-saved', result.saved);
+      button.setAttribute('aria-pressed', String(result.saved));
+      button.setAttribute('aria-label', result.saved
+        ? `Quitar ${productName} de la lista de deseos`
+        : `Guardar ${productName} en la lista de deseos`);
+      const feedback = form.querySelector('[data-wishlist-feedback]');
+      if (feedback) feedback.textContent = result.message;
+
+      document.querySelectorAll('[data-wishlist-count]').forEach((badge) => {
+        badge.textContent = String(result.count);
+        badge.hidden = result.count === 0;
+      });
+      document.querySelectorAll('[data-wishlist-total]').forEach((total) => {
+        total.textContent = String(result.count);
+      });
+
+      const wishlistGrid = form.closest('.wishlist-products');
+      if (!result.saved && wishlistGrid) {
+        form.closest('.product-card')?.remove();
+        if (!wishlistGrid.querySelector('.product-card')) {
+          wishlistGrid.hidden = true;
+          const emptyState = document.querySelector('[data-wishlist-empty]');
+          if (emptyState) emptyState.hidden = false;
+        }
+      }
+    } catch {
+      form.submit();
+    } finally {
+      button.disabled = false;
+    }
+  });
+});

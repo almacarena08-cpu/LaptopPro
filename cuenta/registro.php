@@ -42,6 +42,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             );
             session_regenerate_id(true);
             $_SESSION['user_id'] = $userId;
+            merge_guest_wishlist($userId);
             unset($_SESSION['login_next']);
             set_flash('Tu cuenta está lista. Ya podés guardar direcciones y pedidos.');
             redirect($next);

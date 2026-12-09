@@ -53,8 +53,10 @@ require dirname(__DIR__) . '/includes/header.php';
         <?php if (count($gallery) > 1): ?><div class="gallery-thumbs"><?php foreach ($gallery as $index => $image): ?><button type="button" class="gallery-thumb" data-gallery-image aria-label="Ver imagen <?= $index + 1 ?> de <?= h($product['name']) ?>" aria-pressed="<?= $index === 0 ? 'true' : 'false' ?>"><img src="<?= h($image['src']) ?>" alt="<?= h($image['alt']) ?>" width="300" height="200" loading="lazy" decoding="async"></button><?php endforeach; ?></div><?php endif; ?>
       </section>
       <section class="detail-copy">
-        <p class="detail-brand"><?= h(product_brand_name($product)) ?> · <?= h($product['category_name']) ?></p>
-        <h1><?= h($product['name']) ?></h1>
+        <div class="detail-heading-row"><div>
+          <p class="detail-brand"><?= h(product_brand_name($product)) ?> · <?= h($product['category_name']) ?></p>
+          <h1><?= h($product['name']) ?></h1>
+        </div><?= wishlist_button_markup($product, 'detail') ?></div>
         <?php if (!empty($product['tag'])): ?><span class="product-tag<?= $product['compare_at'] !== null && $product['compare_at'] > $product['price'] ? ' product-tag--sale' : '' ?>"><?= h($product['tag']) ?></span><?php endif; ?>
         <p class="lead"><?= h($product['description']) ?></p>
         <div class="detail-price-box"><div class="detail-price"><span class="price-now"><?= money_ars($product['price']) ?></span><?php if ($product['compare_at'] !== null && $product['compare_at'] > $product['price']): ?><span class="price-old"><?= money_ars($product['compare_at']) ?></span><?php endif; ?><span class="price-unit">ARS</span></div><small class="demo-price-note">Precio de demostración · valores ficticios</small></div>
