@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220">
+<defs><linearGradient id="k" x1="0" x2="1"><stop stop-color="#202b3b"/><stop offset="1" stop-color="#10151e"/></linearGradient></defs>
+<rect x="22" y="62" width="276" height="112" rx="14" fill="url(#k)" transform="rotate(-4 160 118)"/>
+<g fill="#edf1f5" transform="rotate(-4 160 118)">
+<rect x="42" y="82" width="24" height="20" rx="3"/><rect x="72" y="82" width="24" height="20" rx="3"/><rect x="102" y="82" width="24" height="20" rx="3"/><rect x="132" y="82" width="24" height="20" rx="3"/><rect x="162" y="82" width="24" height="20" rx="3"/><rect x="192" y="82" width="24" height="20" rx="3"/><rect x="222" y="82" width="24" height="20" rx="3"/><rect x="252" y="82" width="24" height="20" rx="3"/>
+<rect x="48" y="108" width="30" height="20" rx="3"/><rect x="84" y="108" width="24" height="20" rx="3"/><rect x="114" y="108" width="24" height="20" rx="3"/><rect x="144" y="108" width="24" height="20" rx="3"/><rect x="174" y="108" width="24" height="20" rx="3"/><rect x="204" y="108" width="24" height="20" rx="3"/><rect x="234" y="108" width="42" height="20" rx="3"/>
+<rect x="62" y="134" width="42" height="20" rx="3"/><rect x="110" y="134" width="112" height="20" rx="3"/><rect x="228" y="134" width="48" height="20" rx="3"/>
+</g>
+</svg>

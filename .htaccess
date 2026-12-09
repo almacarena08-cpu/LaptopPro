@@ -1,0 +1,15 @@
+Options -Indexes
+DirectoryIndex index.php index.html
+RewriteEngine On
+RewriteBase /nexora/
+
+# Páginas limpias y SEO dinámico desde PHP.
+RewriteRule ^index\.html$ /nexora/ [R=301,L,NC]
+RewriteRule ^robots\.txt$ robots.php [L]
+RewriteRule ^sitemap\.xml$ sitemap.php [L]
+RewriteRule ^checkout/?$ checkout/index.php [QSA,L,NC]
+RewriteRule ^producto/([a-z0-9-]+)/?$ producto/index.php?slug=$1 [QSA,L,NC]
+RewriteRule ^(.*/)?index\.html$ $1 [R=301,L,NC]
+
+# Evita abrir archivos de configuración, datos o código parcial desde el navegador.
+RewriteRule ^(config|database|includes|content|app)/ - [F,L,NC]
