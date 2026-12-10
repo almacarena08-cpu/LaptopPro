@@ -9,6 +9,10 @@ if (current_user() !== null) {
 $next = safe_return_path((string) ($_GET['next'] ?? $_SESSION['login_next'] ?? '/cuenta/'), '/cuenta/');
 $errors = [];
 $identifier = '';
+if ($_SERVER['REQUEST_METHOD'] !== 'POST' && isset($_SESSION['google_auth_error'])) {
+    $errors[] = (string) $_SESSION['google_auth_error'];
+    unset($_SESSION['google_auth_error']);
+}
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     require_valid_csrf();
     $identifier = trim((string) ($_POST['identifier'] ?? ''));

@@ -16,7 +16,7 @@ final class SchemaDAO
         foreach ([
             'SELECT id FROM categories LIMIT 0',
             'SELECT id, stock_quantity FROM products LIMIT 0',
-            'SELECT id FROM users LIMIT 0',
+            'SELECT id, google_sub FROM users LIMIT 0',
             'SELECT id FROM user_addresses LIMIT 0',
             'SELECT user_id, product_id FROM wishlist_items LIMIT 0',
             'SELECT id FROM orders LIMIT 0',

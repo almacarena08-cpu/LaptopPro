@@ -35,3 +35,19 @@ $pdo->exec(<<<'SQL'
     SQL
 );
 fwrite(STDOUT, "La tabla de lista de deseos está lista.\n");
+
+$googleSubject = $pdo->query("SHOW COLUMNS FROM users LIKE 'google_sub'")->fetch();
+if (!$googleSubject) {
+    $pdo->exec('ALTER TABLE users ADD COLUMN google_sub VARCHAR(255) NULL DEFAULT NULL AFTER password_hash');
+    fwrite(STDOUT, "La identidad de Google se agregó a las cuentas.\n");
+} else {
+    fwrite(STDOUT, "La identidad de Google ya estaba configurada.\n");
+}
+
+$googleIndex = $pdo->query("SHOW INDEX FROM users WHERE Key_name = 'uq_users_google_sub'")->fetch();
+if (!$googleIndex) {
+    $pdo->exec('ALTER TABLE users ADD UNIQUE KEY uq_users_google_sub (google_sub)');
+    fwrite(STDOUT, "El índice único de Google está listo.\n");
+} else {
+    fwrite(STDOUT, "El índice único de Google ya estaba configurado.\n");
+}

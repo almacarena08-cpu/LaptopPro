@@ -2,6 +2,8 @@
 $registerActive = $authMode === 'register';
 $loginUrl = url('/cuenta/ingresar.php?next=' . rawurlencode($next));
 $registerUrl = url('/cuenta/registro.php?next=' . rawurlencode($next));
+$googleOAuthConfigured = ($appConfig['google_oauth_client_id'] ?? '') !== ''
+    && ($appConfig['google_oauth_client_secret'] ?? '') !== '';
 ?>
 <main id="main" class="auth-shell auth-shell--switcher">
   <div class="auth-card auth-switcher<?= $registerActive ? ' auth-switcher--register' : '' ?>" data-auth-switcher data-auth-mode="<?= $registerActive ? 'register' : 'login' ?>">
@@ -27,6 +29,14 @@ $registerUrl = url('/cuenta/registro.php?next=' . rawurlencode($next));
             </div>
             <button class="button button--primary button--block auth-submit" type="submit">Iniciar sesión <span aria-hidden="true">→</span></button>
           </form>
+          <div class="auth-google">
+            <div class="auth-provider-divider"><span>o continuá con</span></div>
+            <a class="auth-google-button" href="<?= h(url('/cuenta/google.php?next=' . rawurlencode($next))) ?>"<?= $googleOAuthConfigured ? '' : ' aria-describedby="auth-google-note"' ?>>
+              <span class="auth-google-mark" aria-hidden="true">G</span>
+              <span>Continuar con Google</span>
+            </a>
+            <?php if (!$googleOAuthConfigured): ?><p class="auth-google-note" id="auth-google-note">El acceso con Google requiere configurar las credenciales del sitio.</p><?php endif; ?>
+          </div>
           <p class="auth-switch">¿No tenés cuenta? <a href="<?= h($registerUrl) ?>" data-auth-mode="register">Crear cuenta</a></p>
           <p class="auth-help">¿Necesitás ayuda? <a href="<?= h(url('/contacto/')) ?>">Contactanos</a></p>
         </div>

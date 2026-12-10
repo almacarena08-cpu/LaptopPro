@@ -7,7 +7,7 @@ Tienda de tecnología de demostración en PHP 8 y MySQL/MariaDB. El catálogo, l
 1. Copiá la carpeta `nexora` completa a `C:\xampp\htdocs\nexora`.
 2. Abrí XAMPP Control Panel e iniciá **Apache** y **MySQL**.
 3. En `http://localhost/phpmyadmin/`, importá `database/nexora.sql`. Si ya usabas una versión anterior, hacé una copia de la base primero y luego importá este archivo: crea las tablas nuevas sin borrar productos ni cuentas existentes.
-4. Si estás actualizando una base anterior, ejecutá esta revisión desde una consola de Windows para agregar el inventario y la lista de deseos sin borrar datos existentes:
+4. Si estás actualizando una base anterior, ejecutá esta revisión desde una consola de Windows para agregar el inventario, la lista de deseos y el acceso de Google sin borrar datos existentes:
 
    ```powershell
    C:\xampp\php\php.exe C:\xampp\htdocs\nexora\database\migrate.php
@@ -23,13 +23,29 @@ Tienda de tecnología de demostración en PHP 8 y MySQL/MariaDB. El catálogo, l
 
 El usuario y contraseña de MySQL están en `config/database.php`. La configuración inicial usa el valor predeterminado de XAMPP: usuario `root` y contraseña vacía. Si tu instalación usa otra contraseña, actualizá ese archivo.
 
+## Acceso con Google
+
+1. En Google Cloud Console, creá credenciales OAuth 2.0 de tipo **Aplicación web** y configurá la pantalla de consentimiento.
+2. Agregá esta URI autorizada de redirección: `http://localhost/nexora/cuenta/google.php`.
+3. En `C:\xampp\apache\conf\httpd.conf`, definí las variables siguientes con los valores de tus credenciales y reiniciá Apache. No guardes el secreto en el repositorio:
+
+   ```apache
+   SetEnv GOOGLE_OAUTH_CLIENT_ID "tu-client-id"
+   SetEnv GOOGLE_OAUTH_CLIENT_SECRET "tu-client-secret"
+   SetEnv GOOGLE_OAUTH_REDIRECT_URI "http://localhost/nexora/cuenta/google.php"
+   ```
+
+4. Ejecutá la migración del paso 4 de instalación para agregar el identificador de Google a las cuentas existentes.
+
+El botón se muestra en el acceso. Las cuentas nuevas se crean con el correo verificado de Google; si ese correo ya existe, se vincula la identidad a esa cuenta.
+
 ## Funciones conectadas a MySQL
 
 - Inicio, categorías, catálogo, búsqueda, filtros combinables, ordenamiento y paginación consultan productos en la base.
 - Cada ficha usa un slug limpio (`/producto/<slug>/`) y carga precio, galería y especificaciones desde MySQL.
 - El carrito mantiene cantidades en una sesión PHP y vuelve a consultar precios actuales en la base.
 - La lista de deseos guarda los productos marcados con el corazón en MySQL para cuentas registradas y en la sesión para visitantes; al ingresar se combinan ambas listas.
-- Registro, inicio de sesión con usuario o correo, cierre de sesión y eliminación de cuenta.
+- Registro, inicio de sesión con usuario o correo o Google, cierre de sesión y eliminación de cuenta.
 - Contraseñas protegidas con el hash de PHP; los formularios usan token CSRF.
 - Libreta de direcciones con nombre de quien recibe, teléfono, calle, número, piso/departamento, barrio, ciudad, provincia, código postal e indicaciones. Las direcciones archivadas quedan en el historial.
 - Checkout con direcciones guardadas, selección de método de pago, resumen del total y guardado de pedidos e ítems.
