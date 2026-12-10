@@ -283,8 +283,17 @@
         request("/api/employees"),
         request("/api/dashboard")
       ]);
+      if (!Array.isArray(employees)) {
+        throw new Error("El servidor devolvió un directorio con formato inesperado.");
+      }
+      if (!stats || !Array.isArray(stats.departments)) {
+        throw new Error("El servidor devolvió estadísticas con formato inesperado.");
+      }
       state.employees = employees;
       state.stats = stats;
+      const departments = getDepartments();
+      if (!departments.includes(state.department)) state.department = "";
+      if (!departments.includes(state.selectedDepartment)) state.selectedDepartment = "";
       clearBanner();
       renderAll();
     } catch (error) {
