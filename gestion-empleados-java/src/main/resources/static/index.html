@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <meta name="description" content="Panel local para organizar el equipo, departamentos y datos de empleados.">
+  <title>Nexo People · Gestión de equipo</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+<svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1.8"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.8"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.8"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.8"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 20v-1.6a3.4 3.4 0 0 0-3.4-3.4H6.4A3.4 3.4 0 0 0 3 18.4V20"/><circle cx="9.5" cy="7.5" r="3.5"/><path d="M21 20v-1.6a3.4 3.4 0 0 0-2.7-3.3M16 4.2a3.5 3.5 0 0 1 0 6.7"/></symbol>
+  <symbol id="i-building" viewBox="0 0 24 24"><path d="M3 21h18M5 21V5l7-3 7 3v16M9 8h.01M15 8h.01M9 12h.01M15 12h.01M9 16h.01M15 16h.01M10 21v-3h4v3"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 19V5M4 19h17"/><path d="m7 15 4-4 3 2 6-7"/><path d="M16 6h4v4"/></symbol>
+  <symbol id="i-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="m19.4 15 .1.1 1.4 1.1-1.4 2.4-1.7-.7-.2.1a7.8 7.8 0 0 1-1.7 1l-.2.1-.3 1.8h-2.8l-.3-1.8-.2-.1a7.8 7.8 0 0 1-1.7-1l-.2-.1-1.7.7-1.4-2.4 1.4-1.1.1-.2a7.8 7.8 0 0 1 0-2l-.1-.2-1.4-1.1 1.4-2.4 1.7.7.2-.1a7.8 7.8 0 0 1 1.7-1l.2-.1.3-1.8h2.8l.3 1.8.2.1a7.8 7.8 0 0 1 1.7 1l.2.1 1.7-.7 1.4 2.4-1.4 1.1-.1.2a7.8 7.8 0 0 1 0 2Z" transform="translate(-1 -1) scale(.96)"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M7 3h3l1.5 4-2 1.5a15 15 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2 2A16 16 0 0 1 5 5a2 2 0 0 1 2-2Z"/></symbol>
+  <symbol id="i-edit" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="m16.5 3.5 4 4L8 20l-5 1 1-5Z"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M8 6V4h8v2m3 0-1 14H6L5 6m4 4v6m6-6v6"/></symbol>
+  <symbol id="i-more" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></symbol>
+</svg>
+
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="/" aria-label="Nexo People, inicio">
+      <span class="brand-mark"><span></span><span></span><span></span></span>
+      <span class="brand-name">nexo<small>PEOPLE</small></span>
+    </a>
+    <button class="workspace-switch" type="button" aria-label="Espacio de trabajo actual">
+      <span class="workspace-avatar">LP</span>
+      <span class="workspace-copy"><small>ESPACIO DE TRABAJO</small><strong>LaptopPro</strong></span>
+      <svg class="icon"><use href="#i-chevron"/></svg>
+    </button>
+
+    <nav class="side-nav" aria-label="Navegación principal">
+      <span class="nav-caption">MENÚ PRINCIPAL</span>
+      <button class="nav-link is-active" type="button" data-view="dashboard"><svg class="icon"><use href="#i-grid"/></svg><span>Resumen</span></button>
+      <button class="nav-link" type="button" data-view="employees"><svg class="icon"><use href="#i-users"/></svg><span>Empleados</span><span class="nav-count" id="navEmployeeCount">0</span></button>
+      <button class="nav-link" type="button" data-view="departments"><svg class="icon"><use href="#i-building"/></svg><span>Departamentos</span></button>
+      <button class="nav-link" type="button" data-view="reports"><svg class="icon"><use href="#i-chart"/></svg><span>Informes</span></button>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <section class="sidebar-note">
+        <span class="sidebar-note-symbol">n.</span>
+        <p>Un equipo que crece</p>
+        <h2>se construye con buenas conversaciones.</h2>
+        <button type="button" data-action="show-note">Ver resumen <svg class="icon"><use href="#i-arrow"/></svg></button>
+        <span class="sidebar-note-orbit"></span>
+      </section>
+      <button class="sidebar-user" type="button" data-action="profile">
+        <span class="avatar avatar-admin">MC</span>
+        <span class="sidebar-user-copy"><strong>Marina Costa</strong><small>Administración</small></span>
+        <svg class="icon"><use href="#i-more"/></svg>
+      </button>
+      <p class="sidebar-version">NEXO PEOPLE <span>·</span> LOCAL</p>
+    </div>
+  </aside>
+
+  <div class="workspace">
+    <header class="topbar">
+      <div class="topbar-start">
+        <button class="icon-button mobile-menu" type="button" data-action="menu" aria-label="Abrir menú"><svg class="icon"><use href="#i-grid"/></svg></button>
+        <div class="breadcrumbs"><span>Workspace</span><span class="breadcrumb-divider">/</span><strong id="currentSection">Resumen</strong></div>
+      </div>
+      <div class="topbar-actions">
+        <label class="global-search"><svg class="icon"><use href="#i-search"/></svg><input id="globalSearch" type="search" placeholder="Buscar personas..." aria-label="Buscar empleados"><kbd>⌘ K</kbd></label>
+        <button class="icon-button notification-button" type="button" data-action="notifications" aria-label="Notificaciones"><svg class="icon"><use href="#i-bell"/></svg><span></span></button>
+        <span class="topbar-divider-line"></span>
+        <button class="profile-button" type="button" data-action="profile">
+          <span class="avatar avatar-admin">MC</span><span class="profile-copy"><strong>Marina Costa</strong><small>Administración</small></span><svg class="icon"><use href="#i-chevron"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <section class="page-view is-active" data-page="dashboard">
+        <header class="page-heading">
+          <div><p class="eyebrow"><span class="live-dot"></span><span id="currentDate">PANEL DEL EQUIPO</span></p><h1>El talento hace que todo pase<span>.</span></h1><p>Una mirada clara a las personas que hacen crecer el equipo.</p></div>
+          <button class="button button-primary" type="button" data-action="add"><svg class="icon"><use href="#i-plus"/></svg>Agregar empleado</button>
+        </header>
+
+        <section class="stats-grid" aria-label="Indicadores del equipo">
+          <article class="stat-card stat-card-blue"><div class="stat-card-top"><span class="stat-icon"><svg class="icon"><use href="#i-users"/></svg></span><span class="stat-tag">EQUIPO</span></div><p>Personas</p><div class="stat-value" id="statTotal">—</div><small>en toda la organización</small><span class="stat-card-decoration"></span></article>
+          <article class="stat-card"><div class="stat-card-top"><span class="stat-icon stat-icon-green"><svg class="icon"><use href="#i-check"/></svg></span><span class="stat-tag stat-tag-green">EN ACTIVIDAD</span></div><p>Activas</p><div class="stat-value" id="statActive">—</div><small>trabajando actualmente</small></article>
+          <article class="stat-card"><div class="stat-card-top"><span class="stat-icon stat-icon-amber"><svg class="icon"><use href="#i-calendar"/></svg></span><span class="stat-tag stat-tag-amber">NOVEDAD</span></div><p>De licencia</p><div class="stat-value" id="statLeave">—</div><small>con ausencia registrada</small></article>
+          <article class="stat-card"><div class="stat-card-top"><span class="stat-icon stat-icon-violet"><svg class="icon"><use href="#i-plus"/></svg></span><span class="stat-tag stat-tag-violet">ÚLTIMOS 30 DÍAS</span></div><p>Incorporaciones</p><div class="stat-value" id="statNew">—</div><small>nuevas personas en el equipo</small></article>
+        </section>
+
+        <section class="insights-grid" aria-label="Distribución del equipo">
+          <article class="panel department-panel">
+            <header class="panel-heading"><div><p class="panel-kicker">DÓNDE ESTAMOS</p><h2>Personas por área</h2><p>Así se distribuye el equipo hoy.</p></div><button class="subtle-button" type="button" data-view="departments">Ver áreas <svg class="icon"><use href="#i-arrow"/></svg></button></header>
+            <div class="department-list" id="departmentList"><div class="loading-line"></div><div class="loading-line"></div><div class="loading-line"></div></div>
+          </article>
+          <article class="panel pulse-panel">
+            <header class="panel-heading"><div><p class="panel-kicker">PULSO DEL EQUIPO</p><h2>Estado actual</h2></div><span class="panel-menu">● ● ●</span></header>
+            <div class="pulse-content"><div class="donut-chart" id="statusDonut"><div><strong id="activeRate">—</strong><span>ACTIVAS</span></div></div><div class="status-legend"><div><i class="legend-dot legend-active"></i><span>Activas</span><strong id="legendActive">—</strong></div><div><i class="legend-dot legend-leave"></i><span>De licencia</span><strong id="legendLeave">—</strong></div><div><i class="legend-dot legend-inactive"></i><span>Inactivas</span><strong id="legendInactive">—</strong></div></div></div>
+            <p class="pulse-footnote"><svg class="icon"><use href="#i-shield"/></svg>Información del equipo guardada localmente.</p>
+          </article>
+        </section>
+
+        <section class="panel team-panel">
+          <header class="panel-heading team-heading"><div><p class="panel-kicker">LAS PERSONAS</p><h2>Tu equipo</h2><p>Un acceso rápido al directorio completo.</p></div><button class="subtle-button" type="button" data-view="employees">Directorio completo <svg class="icon"><use href="#i-arrow"/></svg></button></header>
+          <div class="table-toolbar"><label class="table-search"><svg class="icon"><use href="#i-search"/></svg><input id="employeeSearch" type="search" placeholder="Buscar nombre, puesto o correo..."></label><div class="table-filters"><label><span class="visually-hidden">Filtrar por departamento</span><select id="departmentFilter"><option value="">Todos los departamentos</option></select></label><label><span class="visually-hidden">Filtrar por estado</span><select id="statusFilter"><option value="">Todos los estados</option><option value="ACTIVE">Activo</option><option value="ON_LEAVE">De licencia</option><option value="INACTIVE">Inactivo</option></select></label></div></div>
+          <div class="table-scroll"><table class="employee-table"><thead><tr><th>PERSONA</th><th>DEPARTAMENTO</th><th>UBICACIÓN</th><th>ESTADO</th><th>INGRESO</th><th><span class="visually-hidden">Acciones</span></th></tr></thead><tbody id="employeeRows"><tr><td colspan="6"><div class="table-loading"><span></span>Preparando el directorio...</div></td></tr></tbody></table></div>
+          <footer class="table-footer"><span id="tableCount">Cargando personas...</span><span>Los cambios se guardan automáticamente.</span></footer>
+        </section>
+      </section>
+
+      <section class="page-view" data-page="employees" hidden>
+        <header class="page-heading"><div><p class="eyebrow"><span class="live-dot"></span>DIRECTORIO</p><h1>Las personas detrás de cada logro<span>.</span></h1><p>Información del equipo, ordenada y siempre a mano.</p></div><button class="button button-primary" type="button" data-action="add"><svg class="icon"><use href="#i-plus"/></svg>Agregar empleado</button></header>
+        <section class="panel team-panel employees-directory"><header class="panel-heading"><div><p class="panel-kicker">TODAS LAS PERSONAS</p><h2>Directorio de empleados</h2><p>Buscá, filtrá y actualizá los datos del equipo.</p></div><span class="directory-count" id="directoryCount">— personas</span></header>
+          <div class="table-toolbar"><label class="table-search"><svg class="icon"><use href="#i-search"/></svg><input id="directorySearch" type="search" placeholder="Buscar por nombre, puesto o correo..."></label><div class="table-filters"><label><span class="visually-hidden">Filtrar por departamento</span><select id="directoryDepartment"><option value="">Todos los departamentos</option></select></label><label><span class="visually-hidden">Filtrar por estado</span><select id="directoryStatus"><option value="">Todos los estados</option><option value="ACTIVE">Activo</option><option value="ON_LEAVE">De licencia</option><option value="INACTIVE">Inactivo</option></select></label></div></div>
+          <div class="table-scroll"><table class="employee-table"><thead><tr><th>PERSONA</th><th>DEPARTAMENTO</th><th>UBICACIÓN</th><th>ESTADO</th><th>INGRESO</th><th><span class="visually-hidden">Acciones</span></th></tr></thead><tbody id="directoryRows"><tr><td colspan="6"><div class="table-loading"><span></span>Preparando el directorio...</div></td></tr></tbody></table></div>
+          <footer class="table-footer"><span id="directoryCountFooter">Cargando personas...</span><span>Datos almacenados en esta computadora.</span></footer>
+        </section>
+      </section>
+
+      <section class="page-view" data-page="departments" hidden>
+        <header class="page-heading"><div><p class="eyebrow"><span class="live-dot"></span>ESTRUCTURA</p><h1>Cada área, una pieza clave<span>.</span></h1><p>Conocé cómo se organiza y colabora el equipo.</p></div><button class="button button-primary" type="button" data-action="add"><svg class="icon"><use href="#i-plus"/></svg>Agregar empleado</button></header>
+        <section class="department-overview"><div class="section-title-row"><div><p class="panel-kicker">MAPA DE EQUIPO</p><h2>Departamentos</h2><p>Seleccioná un área para ver quiénes la integran.</p></div><span class="directory-count" id="departmentTotal">— áreas</span></div><div class="department-cards" id="departmentCards"></div></section>
+        <section class="panel department-roster"><header class="panel-heading"><div><p class="panel-kicker">DIRECTORIO POR ÁREA</p><h2 id="departmentRosterTitle">Personas del equipo</h2><p id="departmentRosterSubtitle">Elegí un departamento para filtrar el directorio.</p></div><button class="subtle-button" type="button" data-view="employees">Ver directorio <svg class="icon"><use href="#i-arrow"/></svg></button></header><div class="table-scroll"><table class="employee-table"><thead><tr><th>PERSONA</th><th>DEPARTAMENTO</th><th>UBICACIÓN</th><th>ESTADO</th><th>INGRESO</th><th><span class="visually-hidden">Acciones</span></th></tr></thead><tbody id="departmentRows"><tr><td colspan="6"><div class="table-loading">Elegí un departamento para empezar.</div></td></tr></tbody></table></div></section>
+      </section>
+
+      <section class="page-view" data-page="reports" hidden>
+        <header class="page-heading"><div><p class="eyebrow"><span class="live-dot"></span>LECTURA DEL EQUIPO</p><h1>Una mirada más clara<span>.</span></h1><p>Indicadores simples para entender cómo está compuesto el equipo.</p></div></header>
+        <section class="stats-grid report-stats">
+          <article class="stat-card stat-card-blue"><div class="stat-card-top"><span class="stat-icon"><svg class="icon"><use href="#i-users"/></svg></span><span class="stat-tag">EQUIPO</span></div><p>Personas registradas</p><div class="stat-value" data-report-total>—</div><small>en la organización</small></article>
+          <article class="stat-card"><div class="stat-card-top"><span class="stat-icon stat-icon-green"><svg class="icon"><use href="#i-check"/></svg></span><span class="stat-tag stat-tag-green">ACTIVIDAD</span></div><p>Personas activas</p><div class="stat-value" data-report-active>—</div><small>del equipo total</small></article>
+          <article class="stat-card"><div class="stat-card-top"><span class="stat-icon stat-icon-violet"><svg class="icon"><use href="#i-building"/></svg></span><span class="stat-tag stat-tag-violet">ESTRUCTURA</span></div><p>Departamentos</p><div class="stat-value" data-report-departments>—</div><small>áreas con personas asignadas</small></article>
+        </section>
+        <section class="reports-grid"><article class="panel report-panel"><header class="panel-heading"><div><p class="panel-kicker">COMPOSICIÓN</p><h2>Personas por departamento</h2><p>Distribución actual del equipo.</p></div></header><div class="report-bars" id="reportBars"></div></article><article class="panel report-panel report-status"><header class="panel-heading"><div><p class="panel-kicker">DISPONIBILIDAD</p><h2>Estado del equipo</h2><p>Personas según su estado actual.</p></div></header><div class="report-status-list" id="reportStatus"></div></article></section>
+      </section>
+    </main>
+  </div>
+</div>
+
+<dialog class="modal" id="employeeDialog">
+  <form class="employee-form" id="employeeForm">
+    <header class="modal-heading"><div><p class="panel-kicker" id="dialogEyebrow">NUEVA PERSONA</p><h2 id="dialogTitle">Sumar al equipo</h2><p>Completá los datos para mantener el directorio actualizado.</p></div><button class="icon-button" type="button" data-action="close-employee" aria-label="Cerrar"><svg class="icon"><use href="#i-close"/></svg></button></header>
+    <input type="hidden" name="id">
+    <div class="form-grid">
+      <label class="field field-wide">Nombre y apellido<input name="name" required maxlength="100" placeholder="Ej. Camila Ríos"></label>
+      <label class="field">Correo de trabajo<input name="email" type="email" required maxlength="160" placeholder="nombre@empresa.com"></label>
+      <label class="field">Teléfono<input name="phone" required maxlength="32" placeholder="+54 11 5555 0000"></label>
+      <label class="field">Puesto<input name="role" required maxlength="100" placeholder="Ej. Product Designer"></label>
+      <label class="field">Departamento<input name="department" required maxlength="80" list="departmentOptions" placeholder="Ej. Diseño"><datalist id="departmentOptions"></datalist></label>
+      <label class="field">Ubicación<input name="location" required maxlength="80" placeholder="Ej. Buenos Aires"></label>
+      <label class="field">Fecha de ingreso<input name="hireDate" type="date" required></label>
+      <label class="field field-wide">Estado<select name="status" required><option value="ACTIVE">Activo</option><option value="ON_LEAVE">De licencia</option><option value="INACTIVE">Inactivo</option></select></label>
+    </div>
+    <p class="form-error" id="formError" role="alert" hidden></p>
+    <footer class="modal-actions"><button class="button button-quiet" type="button" data-action="close-employee">Cancelar</button><button class="button button-primary" type="submit" id="saveEmployee"><svg class="icon"><use href="#i-check"/></svg>Guardar empleado</button></footer>
+  </form>
+</dialog>
+
+<dialog class="modal modal-confirm" id="deleteDialog">
+  <div class="confirm-content"><span class="confirm-icon"><svg class="icon"><use href="#i-trash"/></svg></span><p class="panel-kicker">CONFIRMAR ACCIÓN</p><h2>¿Quitar a esta persona?</h2><p id="deleteCopy">La persona dejará de aparecer en el directorio. Esta acción no se puede deshacer.</p><div class="modal-actions"><button class="button button-quiet" type="button" data-action="close-delete">Cancelar</button><button class="button button-danger" type="button" id="confirmDelete">Quitar del equipo</button></div></div>
+</dialog>
+
+<div class="toast-region" id="toastRegion" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
