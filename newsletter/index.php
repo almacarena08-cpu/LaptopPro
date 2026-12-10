@@ -1,7 +1,7 @@
 <?php
 use Nexora\DAO\NewsletterDAO;
 
-require_once __DIR__ . '/includes/bootstrap.php';
+require_once dirname(__DIR__) . '/includes/bootstrap.php';
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     http_response_code(405);

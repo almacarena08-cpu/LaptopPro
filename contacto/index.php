@@ -68,7 +68,7 @@ require dirname(__DIR__) . '/includes/header.php';
       </section>
     </div>
   </div>
-  <section class="lp-contact-map" aria-labelledby="contact-map-title">
+  <section class="lp-contact-map" id="contact-location" aria-labelledby="contact-map-title">
     <h2 id="contact-map-title" class="visually-hidden">Mapa ilustrativo de Buenos Aires</h2>
     <iframe title="Mapa ilustrativo de Buenos Aires, sin ubicación de una sucursal real" src="https://www.openstreetmap.org/export/embed.html?bbox=-58.46%2C-34.64%2C-58.34%2C-34.56&amp;layer=mapnik&amp;marker=-34.6037%2C-58.3816" loading="lazy" referrerpolicy="no-referrer"></iframe>
     <p>Mapa ilustrativo de Buenos Aires · no representa una sucursal real.</p>

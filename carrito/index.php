@@ -3,9 +3,11 @@ use Nexora\DAO\ProductDAO;
 
 require_once dirname(__DIR__) . '/includes/bootstrap.php';
 
+$wishlistView = ($_GET['vista'] ?? '') === 'deseos';
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-    require_valid_csrf();
     $action = is_string($_POST['action'] ?? null) ? $_POST['action'] : '';
+    require_login($action === 'wishlist-toggle' ? '/carrito/?vista=deseos' : '/carrito/');
+    require_valid_csrf();
     $productId = is_string($_POST['product_id'] ?? null) ? trim($_POST['product_id']) : '';
     $_SESSION['cart'] = is_array($_SESSION['cart'] ?? null) ? $_SESSION['cart'] : [];
 
@@ -74,6 +76,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     redirect('/carrito/');
 }
 
+require_login($wishlistView ? '/carrito/?vista=deseos' : '/carrito/');
+
 $cart = is_array($_SESSION['cart'] ?? null) ? $_SESSION['cart'] : [];
 $cartItems = [];
 foreach ($cart as $id => $quantity) {
@@ -104,7 +108,6 @@ $shipping = $subtotal === 0 || $subtotal >= 250000 ? 0 : 8900;
 $hasItems = $cartItems !== [];
 $wishlistProducts = get_wishlist_products();
 $wishlistCount = count($wishlistProducts);
-$wishlistView = ($_GET['vista'] ?? '') === 'deseos';
 $cartItemCount = count($cartItems);
 $pageTitle = 'Carrito de compras | LaptopPro';
 $pageDescription = 'Revisá tu carrito LaptopPro. Los importes y el envío son de demostración; este sitio no procesa pagos.';

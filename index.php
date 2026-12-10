@@ -131,7 +131,7 @@ require __DIR__ . '/includes/header.php';
   <section class="lp-newsletter" aria-labelledby="newsletter-title">
     <div class="lp-container lp-newsletter-inner">
       <div><p class="lp-eyebrow">MANTENETE AL DÍA</p><h2 id="newsletter-title">Novedades y recomendaciones</h2><p>Recibí novedades, ofertas y recomendaciones de productos.</p></div>
-      <form class="lp-newsletter-form" action="<?= h(url('/newsletter.php')) ?>" method="post">
+      <form class="lp-newsletter-form" action="<?= h(url('/newsletter/')) ?>" method="post">
         <?= csrf_field() ?><input type="hidden" name="return_to" value="<?= h(safe_return_path($_SERVER['REQUEST_URI'] ?? '/', '/')) ?>">
         <label class="visually-hidden" for="newsletter-email">Correo electrónico</label><input id="newsletter-email" type="email" name="email" placeholder="Tu correo electrónico" autocomplete="email" maxlength="160" required>
         <button class="lp-button lp-button--primary" type="submit">Sumarme <?= icon('arrow-right', 16) ?></button>
