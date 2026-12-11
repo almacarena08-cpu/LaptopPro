@@ -1,11 +1,11 @@
 package com.laptoppro.people;
 
-import org.springframework.boot.SpringApplication;
+import javafx.application.Application;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
 public class PeopleApplication {
     public static void main(String[] args) {
-        SpringApplication.run(PeopleApplication.class, args);
+        Application.launch(PeopleDesktopApplication.class, args);
     }
 }

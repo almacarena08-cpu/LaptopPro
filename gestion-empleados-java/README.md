@@ -1,6 +1,6 @@
 # Nexo People
 
-Aplicación local para gestionar empleados, departamentos y estados del equipo. Incluye una interfaz web responsive, backend Java con Spring Boot y almacenamiento SQLite.
+Aplicación de escritorio para gestionar empleados, departamentos y estados del equipo. La ventana está construida con JavaFX y los datos se guardan localmente en SQLite.
 
 ## Requisitos
 
@@ -9,10 +9,12 @@ Aplicación local para gestionar empleados, departamentos y estados del equipo. 
 
 ## Ejecutar
 
-Desde esta carpeta:
+Desde esta carpeta, ejecutá:
 
 ```powershell
-mvn spring-boot:run
+mvn javafx:run
 ```
 
-Abrí `http://127.0.0.1:8090`. Los datos se guardan en `data/employees.db`; al iniciar por primera vez se carga un equipo de ejemplo. La aplicación escucha solo en la computadora local.
+También podés abrir la clase `PeopleApplication` desde VS Code y elegir **Run Java**.
+
+No hace falta abrir un navegador. Los datos se guardan en `data/employees.db`; al iniciar por primera vez se carga un equipo de ejemplo.
